@@ -28,3 +28,6 @@ Thumbs.db
 # Python caches
 __pycache__/
 *.py[cod]
+
+# Generated GitHub Pages site output
+_site/

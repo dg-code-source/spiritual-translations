@@ -1,5 +1,7 @@
 # Spiritual Translations
 
+> **Read Online:** [dg-code-source.github.io/spiritual-translations](https://dg-code-source.github.io/spiritual-translations/) — searchable, mobile-friendly reader with Light/Sepia/Dark themes, font controls, and side-by-side English/Hindi comparison (auto-deployed from `translations/` via GitHub Pages).
+
 A curated archive of English-to-Hindi / Hinglish spiritual translations, bilingual teachings, original transcripts, reusable translation prompts, glossaries, and reference texts.
 
 ## Repository Structure

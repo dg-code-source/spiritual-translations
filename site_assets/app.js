@@ -1,0 +1,171 @@
+(function () {
+  const root = document.documentElement;
+  const THEME_KEY = "st_theme";
+  const SIZE_KEY = "st_font_size";
+  const LANG_KEY = "st_lang_mode";
+
+  // Theme
+  const savedTheme = localStorage.getItem(THEME_KEY) || "light";
+  root.setAttribute("data-theme", savedTheme);
+
+  function updateThemeBtns() {
+    const cur = root.getAttribute("data-theme");
+    document.querySelectorAll("[data-set-theme]").forEach((btn) => {
+      btn.classList.toggle("active", btn.getAttribute("data-set-theme") === cur);
+    });
+  }
+  document.querySelectorAll("[data-set-theme]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const t = btn.getAttribute("data-set-theme");
+      root.setAttribute("data-theme", t);
+      localStorage.setItem(THEME_KEY, t);
+      updateThemeBtns();
+    });
+  });
+  updateThemeBtns();
+
+  // Font size
+  let size = parseFloat(localStorage.getItem(SIZE_KEY) || "1.06");
+  function applySize() {
+    size = Math.min(1.5, Math.max(0.86, size));
+    root.style.setProperty("--read-size", size.toFixed(2) + "rem");
+    localStorage.setItem(SIZE_KEY, size.toFixed(2));
+  }
+  applySize();
+  document.querySelectorAll("[data-font-delta]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      size += parseFloat(btn.getAttribute("data-font-delta"));
+      applySize();
+    });
+  });
+
+  // Reading progress & back-to-top
+  const prog = document.querySelector(".progress-bar");
+  const backTop = document.querySelector(".back-top");
+  function onScroll() {
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    if (prog && h > 0) {
+      prog.style.width = Math.min(100, Math.max(0, (window.scrollY / h) * 100)) + "%";
+    }
+    if (backTop) backTop.classList.toggle("visible", window.scrollY > 420);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  if (backTop) backTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+  // Reader language / split toggle
+  const panesEl = document.querySelector(".panes");
+  const langBtns = document.querySelectorAll("[data-lang-mode]");
+  if (panesEl && langBtns.length) {
+    const panes = Array.from(panesEl.querySelectorAll(".pane"));
+    const available = new Set(panes.map((p) => p.getAttribute("data-pane")));
+    const canSplit = available.has("english") && panes.length >= 2;
+
+    function applyMode(mode) {
+      let chosen = mode;
+      if (chosen === "split" && !canSplit) chosen = panes[0].getAttribute("data-pane");
+      if (chosen !== "split" && !available.has(chosen)) {
+        chosen = available.has("hindi") ? "hindi" : panes[0].getAttribute("data-pane");
+      }
+      panesEl.classList.toggle("split", chosen === "split");
+      panes.forEach((p) => {
+        const key = p.getAttribute("data-pane");
+        if (chosen === "split") {
+          const secondKey = available.has("hindi")
+            ? "hindi"
+            : panes.find((x) => x.getAttribute("data-pane") !== "english")?.getAttribute("data-pane");
+          p.hidden = !(key === "english" || key === secondKey);
+        } else {
+          p.hidden = key !== chosen;
+        }
+      });
+      langBtns.forEach((b) => b.classList.toggle("active", b.getAttribute("data-lang-mode") === chosen));
+      localStorage.setItem(LANG_KEY, chosen);
+    }
+
+    const savedMode = localStorage.getItem(LANG_KEY) || (available.has("hindi") ? "hindi" : panes[0].getAttribute("data-pane"));
+    applyMode(savedMode);
+    langBtns.forEach((b) => b.addEventListener("click", () => applyMode(b.getAttribute("data-lang-mode"))));
+
+    // Keyboard prev/next
+    const prevLink = document.querySelector(".talk-nav a.prev");
+    const nextLink = document.querySelector(".talk-nav a.next");
+    document.addEventListener("keydown", (e) => {
+      if (["INPUT", "TEXTAREA"].includes(document.activeElement?.tagName)) return;
+      if (e.key === "[" && prevLink) window.location.href = prevLink.href;
+      if (e.key === "]" && nextLink) window.location.href = nextLink.href;
+    });
+  }
+
+  // Index search & filter
+  const searchInput = document.getElementById("search-input");
+  const filterBtns = document.querySelectorAll("[data-filter-coll]");
+  const statusBtns = document.querySelectorAll("[data-filter-status]");
+  const resultMeta = document.getElementById("result-meta");
+  const emptyState = document.getElementById("empty-state");
+
+  if (searchInput) {
+    let activeColl = "all";
+    let activeStatus = "all";
+
+    function applyFilter() {
+      const q = searchInput.value.trim().toLowerCase();
+      let visibleTalks = 0;
+      document.querySelectorAll(".coll-section").forEach((sec) => {
+        const sc = sec.getAttribute("data-coll");
+        let secVisible = 0;
+        sec.querySelectorAll(".book-group").forEach((bg) => {
+          let bgVisible = 0;
+          bg.querySelectorAll(".talk-card").forEach((card) => {
+            const haystack = card.getAttribute("data-search") || "";
+            const st = card.getAttribute("data-status") || "";
+            const matchColl = activeColl === "all" || sc === activeColl;
+            const matchStatus = activeStatus === "all" || st.includes(activeStatus);
+            const matchQ = !q || haystack.includes(q);
+            const show = matchColl && matchStatus && matchQ;
+            card.style.display = show ? "" : "none";
+            if (show) {
+              bgVisible++;
+              secVisible++;
+              visibleTalks++;
+            }
+          });
+          bg.style.display = bgVisible ? "" : "none";
+        });
+        sec.style.display = secVisible ? "" : "none";
+      });
+      if (resultMeta) resultMeta.textContent = `Showing ${visibleTalks} teaching${visibleTalks === 1 ? "" : "s"}`;
+      if (emptyState) emptyState.style.display = visibleTalks === 0 ? "block" : "none";
+    }
+
+    searchInput.addEventListener("input", applyFilter);
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const v = btn.getAttribute("data-filter-coll");
+        activeColl = activeColl === v && v !== "all" ? "all" : v;
+        document.querySelectorAll("[data-filter-coll]").forEach((b) => {
+          b.classList.toggle("active", b.getAttribute("data-filter-coll") === activeColl);
+        });
+        applyFilter();
+        if (activeColl !== "all") {
+          const target = document.getElementById("coll-" + activeColl);
+          if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    });
+    statusBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeStatus = btn.getAttribute("data-filter-status");
+        statusBtns.forEach((b) => b.classList.toggle("active", b.getAttribute("data-filter-status") === activeStatus));
+        applyFilter();
+      });
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "/" && document.activeElement !== searchInput) {
+        e.preventDefault();
+        searchInput.focus();
+      }
+    });
+    applyFilter();
+  }
+})();
