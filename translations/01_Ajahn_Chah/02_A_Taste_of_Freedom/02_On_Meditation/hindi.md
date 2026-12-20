@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # ध्यान के विषय में (On Meditation)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[https   www.ajahnchah.org book On_Meditation1.php](https://docs.google.com/document/d/132vDS4eaFgNPMPJB_lCsUZh6veF6wIOENBlYdIpt67M/edit)**
-
 ---
 
 ध्यान पर (On Meditation)

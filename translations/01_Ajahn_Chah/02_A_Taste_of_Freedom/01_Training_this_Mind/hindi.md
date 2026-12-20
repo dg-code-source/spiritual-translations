@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # इस Mind को Train करना (Training this Mind)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[https   www.ajahnchah.org book Training_this_Mind...](https://docs.google.com/document/d/1CEOVIxN8cnUjk8U0UppybB6lKJUfmYKKoGvkgp6CZqc/edit)**
-
 ---
 
 इस Mind को Train करना

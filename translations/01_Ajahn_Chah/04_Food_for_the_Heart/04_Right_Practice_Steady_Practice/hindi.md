@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # सही Practice - स्थिर Practice (Right Practice - Steady Practice)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[सही Practice - स्थिर Practice](https://docs.google.com/document/d/1-vnQuE5QSK820LmEGlmSOoQQ8j-UqnntYvIh4ZgWQ2A/edit)**
-
 ---
 
 क्या आपने कभी ध्यान दिया है कि जब हम meditate करने बैठते हैं, तो शांति पाने की बजाय हमारा Mind अक्सर और भी ज़्यादा बेचैन हो जाता है? हम चाहते हैं कि सब कुछ तुरंत शांत हो जाए, लेकिन यही desire हमारी Practice में एक बड़ी रुकावट बन जाती है।

@@ -51,38 +51,38 @@ Emit `===NEXT===`
 ​
 Emit `===PROMPT===`
 ​
-## \[Section Title:]
+## [Section Title:]
 ​
-### \[Sub-section Title:]
+### [Sub-section Title:]
 ​
-\[Original transcript text...]
+[Original transcript text...]
 ​
-### \[Sub-section Title:]
+### [Sub-section Title:]
 ​
-\[Original transcript text...]
+[Original transcript text...]
 ​
-### \[Sub-section Title:]
+### [Sub-section Title:]
 ​
-\[Original transcript text...]
+[Original transcript text...]
 ​
-### \[Sub-section Title:]
+### [Sub-section Title:]
 ​
-\[Original transcript text...]
+[Original transcript text...]
 ​
-### \[Sub-section Title:]
+### [Sub-section Title:]
 ​
-\[Original transcript text...]
+[Original transcript text...]
 ​
 Emit `===NEXT===`
 ​
 Emit `===PROMPT===`
 ​
-## \[Next Section Title:]
+## [Next Section Title:]
 ​
-### \[Sub-section Title:]
+### [Sub-section Title:]
 ​
-\[Original transcript text...]
+[Original transcript text...]
 ​
-\---
+---
 ​
 **Input Text:**

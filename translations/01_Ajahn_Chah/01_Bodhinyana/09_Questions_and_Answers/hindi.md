@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # सवाल और जवाब (Questions and Answers)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[सवाल और जवाब](https://docs.google.com/document/d/1YntFfray8psVtXo5xjDWMPcufE4FIvsjf3O3FdM57VY/edit)**
-
 ---
 
 सवाल और जवाब

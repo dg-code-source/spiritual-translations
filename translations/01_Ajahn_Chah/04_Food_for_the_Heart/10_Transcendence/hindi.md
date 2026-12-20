@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # Transcendence - लोकोत्तर (Transcendence)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[Transcendence - लोकोत्तर](https://docs.google.com/document/d/1U99YsUoW3GFc0POoG4VN7sZWM8RhEmwrJInxATJ1JIo/edit)**
-
 ---
 
 इस धम्म चर्चा में अजान चाह यह गहराई से समझाते हैं कि सच्ची Practice बाहरी दिखावे, शरीर को कष्ट देने, या अंधे कर्मकांडों में उलझने के बारे में नहीं है, बल्कि अपने Mind को समझने और Clinging को let go करने के बारे में है. जिस तरह उन पाँच तपस्वियों ने भगवान बुद्ध को गलत समझा जब उन्होंने natural तरीके से जीना शुरू किया, आज भी कई लोग धम्म को गलत समझते हैं और अपने शरीर, अपनी धारणाओं, और wrong view से मजबूती से बंधे रहते हैं. दुख को पार करने के लिए, हमें केवल apparent पर अटकने के बजाय transcendent को देखना होगा. Nature के natural प्रवाह को observe करके और Right View बनाए रखकर, हम चीजों को बिना सख्ती से पकड़े, बस हल्के से hold करना सीखते हैं. अंततः, सच्ची wisdom इसी में है कि हम लगातार विचार करें, self के भ्रम को छोड़ें, और present क्षण में problems को तुरंत let go करके शांति प्राप्त करें. आए हम इस talk को सुने .

@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # सही दृष्टिकोण - शांति का मार्ग (Right View - the Place of Coolness)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[सही दृष्टिकोण  शांति का मार्ग](https://docs.google.com/document/d/1RDvhj_sWUJ8FfMHcJONC9z9EAY3oXqFWw9eBH5k1adA/edit)**
-
 ---
 
 आज हम अजान चाह की एक बहुत ही सरल लेकिन गहरी शिक्षा पर contemplate करेंगे। इस उपदेश में, अजान चाह हमें बताते हैं कि कैसे हमारा Mind हमें लगातार धोखा देता है। हम अपनी unhappiness और problems के लिए हमेशा externals को, दूसरे लोगों को या परिस्थितियों को दोष देते हैं। लेकिन असली कारण बाहर नहीं, बल्कि हमारे अंदर मौजूद Wrong View है।

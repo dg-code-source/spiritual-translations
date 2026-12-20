@@ -1,46 +1,31 @@
-# Fresh Audit & Reorganization Report
+# Audit & Remediation Report
 
-## Overview
+## Summary
 
-A full fresh audit was performed across all local files (1,375 non-`desktop.ini` files) and Google Drive exports (145 relevant `.gdoc` / `.gsheet` documents exported cleanly to Markdown/CSV). Previously generated `MASTER_ORGANIZATION_PLAN.md` assumptions were not trusted blindly; every talk folder was checked for language purity, prompt contamination, missing-source placeholders, duplicates, and privacy/secret leaks.
+Following the initial repository import (`15c2178`), a full **10-step forensic review**, a **100-check automated audit**, and a **lecture-by-lecture review of every Ajahn Chah work** were executed. Every confirmed error, wrong mapping, duplicate, AI-chat leak, encrypted PDF, and Google Docs formatting artifact has been remediated.
 
-## Key Corrections Made
+## Key Fixes Applied
 
-1. **Rescued 8 authentic Hindi / bilingual teachings wrongly omitted from the previous organization:**
-   - `02_Ajahn_Sumedho`: *Life Is Not About the Way Things Should Be*, *Reflective Vinaya*, *Samma Samadhi*, and *What Is the Purpose and Meaning of Worldly Life*
-   - `06_LP_Piak`: *How to Enter the Stream* (7,173w Hindi + 7,052w English)
-   - `10_Sri_Annamalai_Swami`: *The Thoughtfree State* (1,849w bilingual)
-   - `11_J_Krishnamurti`: *One Truth the Mind Cannot Accept* (3,021w Hindi + 4,575w English)
-   - `12_David_Bohm`: *Representation and Presentation* (6,878w bilingual Hindi + 20,254w English)
-2. **Fixed mislabeled or corrupted files inside the previous `Organized_Translations/`:**
-   - `14_Life_of_Buddha/01_20_Stories_of_the_Buddha/hindi.md`: Replaced a 1,067-word prompt template with the real **44,463-word Hindi translation** exported from Google Drive.
-   - `17_Life_of_Buddha/01_10_Major_Events`: Both files were prompt templates (not stories); moved to `prompts/life_of_buddha/`.
-   - `01_Ajahn_Chah/09_Epilogue_and_Reference/02_Glossary_of_Pali_Words/hindi.md`: Contained the `MstrPmtLoop-v4` prompt instead of a glossary; removed, and moved the authentic English Pāli glossary to `references/Ajahn_Chah/glossary_of_pali_words.md`.
-   - `02_Ajahn_Sumedho/08_Are_You_a_Slave_to_Your_Imagination/english.md`: Replaced duplicated Hindi text with the real English file from the archive.
-   - `04_Ajahn_Jayasaro/01_The_Practice_of_Observation/english.md` and `07_Ram_Dass/07_Sleep_Within_Sleep_Within_Sleep/english.md`: Replaced missing-source stubs with real English sources found in the archive.
-   - `08_Swami_Sharnanandji`: Renamed 5 mislabeled `english.md` files to `hindi_simple.md` / `hinglish.md` to accurately reflect their language; removed 2 missing-source stubs.
-   - Removed 5 duplicate Hindi files mistakenly saved as `english.md` (*A Leaking Roof*, *Trees in the Forest*, *A Gust of Wind*, *Conversion of Sariputta and Moggallana*, *Retreat to Parileyyaka Forest*) and 3 remaining missing-source stubs (*Relaxed Attention*, *Daughters and Sons*, *The Mango Tree*).
-   - Consolidated duplicated bilingual *Meditation Practice* (Ram Dass) into `bilingual.md`.
-3. **Rescued valuable Google Drive-only content:**
-   - `references/Swami_Sharnanandji/Mein_Ki_Khoj_OCR_merged.md` (14,903-word Devanagari OCR merged document)
-   - `references/Ajahn_Sucitto/embodied_presence_and_connection.csv` (exported from `.gsheet`)
-   - `prompts/gurbani/` (SGGS Source Locator + Gurbani phonetic Devanagari prompts)
-   - `prompts/book_reading/` (*Parami* study assistant prompts + prompt checker)
-   - `prompts/youtube/` (filler removal & punctuation prompts)
-   - `prompts/other_traditions/kabir_poem_translation_project.md`
-   - `translations_pending/Ajahn_Chah/A_Tree_in_a_Forest/` (untranslated English stories + OCR book text)
-   - `translations_pending/Atmananda_Krishna_Menon/direct_path_2000_word_essay.md`
-4. **Standardized formatting & numbering:**
-   - Renumbered verified collections sequentially (`01`–`15`, removing previous gaps `05`, `06`, `11`–`14`).
-   - Stripped stray UTF-8 BOMs and normalized line endings to LF.
+### Ajahn Chah (`01_Ajahn_Chah`)
+- **Moved 2 wrongly mapped talks to `translations_pending/`** (previous `hindi.md` files were duplicates of other talks): `Learning to Listen` (was *Listening Beyond Words*) and `Questions and Answers with Ajahn Chah` (was *Bodhinyana Q&A*).
+- **Restored `02_A_Taste_of_Freedom/03_The_Path_in_Harmony`** with its complete Hindi translation exported from `समाधि और ज्ञान का मार्ग.gdoc` (`2,301w`, `6,785` Devanagari chars).
+- **Marked `03_Living_Dhamma/09_Toward_the_Unconditioned` as `status: "partial"`**: anchor alignment confirmed opening and closing match, while the back half (~40–95%) is compressed/missing (`superstition/fads` at EN 72% absent).
+- **Deduplicated `09_A_Tree_in_a_Forest/01_The_Pierced_Football`** into a single clean `bilingual.md` and stripped the appended video storyboard table.
+- **Added 4 omitted EN+HI similes** to `10_Dhamma_Similes/` (*Damming Wild Water*, *Dirty vs. Clean Clothes*, *Colored Rain Water*, *Training Animals*) and `पढ़ाई और अभ्यास: सच्ची सीख` to `11_Short_Stories/`.
+- **Replaced encrypted `A_Tree_in_a_Forest.pdf`** with the unlocked 118-page edition (`encrypted=False`), added clean OCR for pp. 17–42 (`pages_17_42_clean_ocr.md`), stripped storyboards and fixed `apple_orchard.md` filename typo.
+- Stripped `docs.google.com` source banners (`53` files), stray `________________` dividers (`12` files), and social hashtags (`A_Leaking_Roof`).
+- Renumbered top-level folders sequentially (`01`–`11`) and added [`translations/01_Ajahn_Chah/COMPLETENESS.md`](../translations/01_Ajahn_Chah/COMPLETENESS.md).
 
-## Items Intentionally Excluded from Git
+### Other Collections, Prompts & References
+- **`02_Ajahn_Sumedho`:** Removed duplicate talk *Life Is Not About the Way Things Should Be*, added missing YAML frontmatter to *Are You a Slave to Your Imagination* `english.md`, and renumbered subfolders sequentially (`01`–`11`).
+- **`07_Ram_Dass`:** Upgraded *Seasons of Our Lives* (`Hindi-text.md`, `20,160` Deva) and *Who Am I* (with introduction, `19,969` Deva); switched *Becoming Ram Dass* (`v5.txt`, removing `306` `<br>` tags) and *No Such Thing As Mundane* (`fourth.txt`, removing AI `REFINEMENT SUMMARY` header) to clean Hindi-only editions; stripped `1,850` raw YouTube timestamps from *No Such Thing As Mundane* `english.md`; labeled *Beyond Success* as `summary`.
+- **`08_Swami_Sharnanandji`:** Removed `SESSION STATE` chat leaks and `218` `<br>` tags from *अपनी प्रसन्नता* and *सूक्ष्म ज्ञान*; stripped `241` raw timestamps from *करो सेवा*; switched *मैं क्या है* `hindi_simple.md` to clean prose (`v3.txt`, removing AI preamble); added omitted *अपनी प्रसन्नता* glossary to `prompts/swami_sharnanandji/`. *(Note: `Mein_Ki_Khoj_new.pdf` 50-page copy remains preserved in the non-Git archive.)*
+- **`12_David_Bohm`:** Labeled `01` (`condensed`) and `02` (`summary`) accurately.
+- **`14_Life_of_Buddha`:** Unescaped `819` Google Docs backslash escapes in *20 Stories* `english.md` so all headings render cleanly.
+- **`15_Canonical_Events`:** Removed Events 1 & 2 (verbatim duplicates of Events 1 & 2 inside *20 Stories of the Buddha* `hindi.md`); kept unique *The Mango Tree* as `01`.
+- **`prompts/` & `references/`:** Removed duplicate `recipe_template.txt`; added `training_project_sample.json`; fixed filename typos (`Consolidated output`, `Linguistic-check.md`); closed unmatched code fence in `Translation-Prompt-v1.md`; unescaped `31` prompt files and `Mein_Ki_Khoj_OCR_merged.md`; stripped UTF-8 BOM from `word-list.csv`; normalized CRLF→LF across CSV/HTML files.
 
-All original files not submitted to Git were preserved outside the repository in a separate non-Git archive folder (nothing was deleted):
-- Large audio/video/image media (`Archive/` ~174 GB, loose `.mp4`/`.png` files)
-- Unrelated non-spiritual / scratch folders (e.g., unrelated OCR conversion folders and per-page scratch images/docs)
-- Redundant prompt backups/older iterations (`backup/`, `Version2/`, `Version3/`, `expriment-1/`, `expriment-2/`, older `v1`–`v4` recipe copies)
-- Duplicate PDF scans and Word temp lock files (`~$alysis.docx`)
-- Empty Google Doc stub (root `Prompt Checker.gdoc`, 0 words)
-- Published third-party book DOCX (`Parami-Ways-to-Cross-Lifes-Floods-Ajahn-Sucitto.docx`) kept out of the public repository
-- Google Drive shortcut stubs (`.gdoc`, `.gsheet`) and Windows `desktop.ini` files
+## Excluded From Git (Preserved Outside Repo)
+
+- Large audio/video/image media (`~174 GB`), unrelated non-spiritual/OCR scratch folders, redundant prompt backups/old versions, duplicate PDF scans, empty stubs, and published third-party book DOCX (*Parami*).
+- Misplaced *Swami Sharnanandji* 5-column QA table (`चित्त शुद्धि जीवन का सार.gdoc`) found inside the original Ajahn Chah folder.

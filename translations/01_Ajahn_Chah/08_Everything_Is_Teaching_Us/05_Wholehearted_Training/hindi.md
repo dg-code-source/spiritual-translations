@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # पूरे मन से Training (Wholehearted Training)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[पूरे मन से Training](https://docs.google.com/document/d/10aYEXFgdE5YX_lwO2Db1ufwPMsRCs8Hm7dCSxe4BwQs/edit)**
-
 ---
 
 अजान Chah की शिक्षा का सार यह है कि इस दुनिया में भौतिक सुविधाएँ या गरीबी हमारे असली Happiness या दुख का कारण नहीं हैं, बल्कि सच्ची शांति हमारे Mind के भीतर धम्म और Morality की Practice से आती है. जैसे जंगल के monks अत्यंत कठिन परिस्थितियों में भी अपनी Awareness और समाधि को मज़बूत करते हैं, वैसे ही आप सभी को अपने पारिवारिक जीवन में धैर्य और Right Livelihood के साथ अपना काम करना चाहिए. जब Problems आएं, तो Contemplate करें कि यह शरीर और दुनिया केवल पृथ्वी, जल, अग्नि और वायु के तत्वों का एक संग्रह है, इसलिए अपने Attachments और Delusion से मुक्त हों. केवल मठ में आकर नियम लेना ही काफी नहीं है; अपनी रोज़मर्रा की Situation में Wisdom का उपयोग करें, गलत कामों से बचें, और अपने Mind को स्थिर करके इस दुख को पार करने का पूरे मन से प्रयास करें. आए हम इसे सुने .

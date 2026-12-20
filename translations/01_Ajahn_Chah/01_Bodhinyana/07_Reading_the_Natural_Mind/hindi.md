@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # Natural Mind को पढ़ना (Reading the Natural Mind)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[Natural Mind को पढ़ना](https://docs.google.com/document/d/1KK062l51BQh4goZgBmBoet2Ih40aMS4_mnCFBgwpXNE/edit)**
-
 ---
 
 A Dhammatalk by अजान Chah

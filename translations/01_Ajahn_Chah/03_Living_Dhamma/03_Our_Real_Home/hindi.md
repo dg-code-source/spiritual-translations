@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # हमारा असली घर (Our Real Home)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[हमारा असली घर](https://docs.google.com/document/d/1T2Eh8u_F8eegIpZ1TP4LHXIyQMtWq1p-UN3rjPG-He4/edit)**
-
 ---
 
 यह श्रद्धेय अजान चाह (Ajahn Chah) के सबसे गहरे और मार्मिक उपदेशों में से एक, "Our Real Home" की प्रस्तुति है. यह उपदेश उन्होंने अपनी एक वयोवृद्ध शिष्या को तब दिया था, जब वह अपने जीवन के अंतिम चरण में थीं और बीमारी से जूझ रही थीं.

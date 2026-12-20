@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # अनाश्रय - कोई ठहराव नहीं (No Abiding)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[No Abiding](https://docs.google.com/document/d/1R3BFKT-BKRpf6xwtZuykgKtG9-lB7diVBQ30lGfDT-k/edit)**
-
 ---
 
 No Abiding

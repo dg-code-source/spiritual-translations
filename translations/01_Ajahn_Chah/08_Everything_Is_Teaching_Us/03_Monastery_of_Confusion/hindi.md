@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # confusion का आश्रम (Monastery of Confusion)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[confusion का आश्रम](https://docs.google.com/document/d/1-vVhpSnokMzpmVB3MzyzZEK96tLtPLJIpMQyZvdSAFw/edit)**
-
 ---
 
 अजान चाह हमें सिखाते हैं कि सच्ची Practice का अर्थ आपस में harmony बनाए रखना और दूसरों के आध्यात्मिक विकास को Nature के अनुसार स्वीकार करना है, ठीक एक दवा बेचने वाले की तरह जो बिना किसी को मजबूर किए अपनी दवा पेश करता है. अपने meditation में, चाहे Mind अंधकारमय हो, नींद से भरा हो, या आनंदित हो, हमें कभी संदेह नहीं करना चाहिए और न ही किसी भी state से attachment रखना चाहिए. हमें गहराई से यह समझना चाहिए कि happiness और दुख दोनों वास्तव में पूरी तरह से समान हैं, इसलिए हमें दोनों को समान रूप से let go करना सीखना चाहिए. वितक्क और विचार का कुशलता से उपयोग करके हम गहरी शांति का experience कर सकते हैं. अंततः, लगातार awareness और अपने निरंतर प्रयासों के माध्यम से, हमारा Mind उस स्थिर, बहते पानी की तरह बन जाता है जहाँ समाधि और wisdom एक साथ मौजूद होते हैं, जिससे हम हर situation में बिना डगमगाए सच का realization कर पाते हैं. आए हम इस talk को सुने.

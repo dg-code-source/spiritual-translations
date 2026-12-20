@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # Sense contact - Wisdom का स्रोत (Sense Contact - the Fount of Wisdom)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[Sense contact - Wisdom का स्रोत](https://docs.google.com/document/d/1kLxCqtjY60x_UFbeSRjdz-qVnD-2aaJnuDvnb4hbQx4/edit)**
-
 ---
 
 अजान चाह Thai Forest Tradition के एक महान monk थे, जो अपनी बहुत ही सरल, सीधे दिल में उतरने वाली और प्रकृति से जुड़ी शिक्षाओं के लिए जाने जाते हैं. इस धम्म talk में, वह समझाते हैं कि सच्ची शांति दुनिया से दूर भागने या अपनी इंद्रियों को बंद करने में नहीं है. वास्तव में, sense contact ही वह जगह है जहाँ wisdom पैदा होती है. जब हम अपनी आँखें, कान, नाक, जीभ, शरीर और Mind के माध्यम से sights, ध्वनियों और feelings को experience करते हैं, तो हमें उनसे भागने के बजाय उन्हें clearly observe करना चाहिए. रोजमर्रा की problems का बहादुरी से सामना करना और Clinging को छोड़कर अपने Mind को train करना ही असली Practice है. अगर आप भी अपने भीतर सच्ची शांति और Right View जगाना चाहते हैं, तो मैं आप सभी को इस गहरी और सरल शिक्षा को सुनने और इसे अपने जीवन में उतारने के लिए आमंत्रित करता हूँ.

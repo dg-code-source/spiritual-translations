@@ -4,6 +4,7 @@ teacher: "David Bohm"
 language: "hi-en"
 source: "prompts-combined-3.md"
 status: "complete"
+translation_type: "summary"
 ---
 
 # Representation and Presentation

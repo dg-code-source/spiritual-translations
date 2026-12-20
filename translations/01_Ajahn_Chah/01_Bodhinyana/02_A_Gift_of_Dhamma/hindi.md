@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # धम्म का उपहार (A Gift of Dhamma)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[https   www.ajahnchah.org book Gift_Dhamma1.php](https://docs.google.com/document/d/1qpIoFuqP5dzy0dd1EB4IQ3BmxHiQQn5P5cUpns8jPAs/edit)**
-
 ---
 
 A Gift of Dhamma

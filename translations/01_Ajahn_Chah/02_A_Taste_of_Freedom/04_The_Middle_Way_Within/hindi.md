@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # मध्यम मार्ग - दुख से परे शांति (The Middle Way Within)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[मध्यम मार्ग  दुख से परे शांति](https://docs.google.com/document/d/1v3shfgrBL57uKjdGxzagjz-sHFAgT2n_fei7SvtH2GM/edit)**
-
 ---
 
 The Middle Way Within

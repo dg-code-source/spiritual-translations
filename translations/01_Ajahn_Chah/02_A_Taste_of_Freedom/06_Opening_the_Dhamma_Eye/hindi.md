@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # धम्म चक्षु खोलना (Opening the Dhamma Eye)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[Opening the Dhamma Eye](https://docs.google.com/document/d/1eWQQrTZnNF9WEJnSnVRJy8Ic8Dy-yN-nVlmSmfIDANY/edit)**
-
 ---
 
 धम्म Eye खोलना

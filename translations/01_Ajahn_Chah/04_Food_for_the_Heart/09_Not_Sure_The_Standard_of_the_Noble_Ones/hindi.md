@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # Not Sure! - Noble Ones का Standard
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[Not Sure!'' - Noble Ones का Standard](https://docs.google.com/document/d/1WhkJnSeX0xhlcV4Uh4z2BvkxS-Xk-VNsfNde3fN_FIs/edit)**
-
 ---
 
 अजान Chah की यह शिक्षा हमें सिखाती है कि दूसरों को judge करने के बजाय हमें अपने ही Mind पर गहराई से ध्यान देना चाहिए। इस जीवन का सबसे बड़ा सच अनिच्चं है, जिसका अर्थ है कि सब कुछ अनिश्चित है, और इसी को समझना ही असली धम्म है। अपनी Practice के दौरान जब भी कोई pleasant या unpleasant experience हमारे सामने आए, तो हमें ख़ुद से बस यही कहना चाहिए कि "यह sure नहीं है!" और फिर उसे let go कर देना चाहिए। जंगल के पेड़ों के Nature की तरह, जो बिना किसी ज़िद के अपनी दिशा ढूँढ लेते हैं, हमें भी अपनी इच्छाओं से Cling करने के बजाय उन्हें छोड़ना सीखना चाहिए। Right View और Mindfulness के साथ इस अनिश्चितता को स्वीकार करके ही हम अपने Defilements को उखाड़ सकते हैं। किसी भी सांसारिक चीज़ को कसकर मत पकड़िए, क्योंकि इसी धैर्य और समझ के ज़रिए हम दुख के पार जाकर सीधे भगवान बुद्ध के क़रीब पहुँचते हैं। आए हम इस talk को सुने .

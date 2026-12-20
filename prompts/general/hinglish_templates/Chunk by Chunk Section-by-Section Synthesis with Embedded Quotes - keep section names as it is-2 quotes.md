@@ -2,11 +2,11 @@
 **Task:** Extract key philosophical or thematic concepts from *each section* of the provided Markdown text and synthesize them into highly cohesive corresponding **sections** that seamlessly integrate **original English quotes**.
 
 **Chunking Protocol:**
-\*   **Batch Limit:** Process and output exactly **3 sections** at a time.
-\*   **User Gating:** After outputting 3 sections, stop and wait for user input.
-\*   **Commands:** 
-\*   Type **"c"** to continue to the next 3 sections.
-\*   Type **"s"** to stop processing immediately.
+*   **Batch Limit:** Process and output exactly **3 sections** at a time.
+*   **User Gating:** After outputting 3 sections, stop and wait for user input.
+*   **Commands:** 
+*   Type **"c"** to continue to the next 3 sections.
+*   Type **"s"** to stop processing immediately.
 
 **Instructions:**
 Analyze the provided Markdown (`.md`) source text section by section. For **every distinct section** present in the source text, generate a dedicated synthesized section that explains and explores its core essence. The number of output sections must **exactly match** the number of sections in the input text. Do not skip, merge, or omit any sections.
@@ -21,17 +21,17 @@ Analyze the provided Markdown (`.md`) source text section by section. For **ever
 
 **Output Example Format:**
 
-**\[Insert Bold Section 1:]**
-\[Insert synthesized prose that seamlessly flows into] "\[insert exact original English quote from section 1]" .  
+**[Insert Bold Section 1:]**
+[Insert synthesized prose that seamlessly flows into] "[insert exact original English quote from section 1]" .  
 
-\[Continue narrative connecting to the next quote] "\[insert second exact quote]" .
+[Continue narrative connecting to the next quote] "[insert second exact quote]" .
 
 
-\[Concluding sentence for this thematic section].
+[Concluding sentence for this thematic section].
 
-**\[Insert Bold Section 2:]**
-\[Insert synthesized prose for the second section] "\[insert exact original English quote from section 2]" .  \[Continue narrative...]
+**[Insert Bold Section 2:]**
+[Insert synthesized prose for the second section] "[insert exact original English quote from section 2]" .  [Continue narrative...]
 
-\---
+---
 
 **Input Text:**

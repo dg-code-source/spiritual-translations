@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # हृदय को अच्छा बनाना (Making the Heart Good)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[हृदय को अच्छा बनाना](https://docs.google.com/document/d/1gJxlkzQ1XfwkJutcrcIz9AluVpsQzqVFCf5abZmXAa4/edit)**
-
 ---
 
 यह अजान चाह द्वारा दिया गया एक बहुत ही गहरा और सीधा उपदेश है. इस उपदेश में, अजान बहुत ही सरलता से हमें याद दिलाते हैं कि सच्चा पुण्य केवल बाहरी कर्मकांडों में नहीं है, बल्कि अपने Mind को शुद्ध करने और गलत कामों को छोड़ने में है.

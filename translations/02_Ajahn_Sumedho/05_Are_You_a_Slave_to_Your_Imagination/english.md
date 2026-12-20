@@ -1,3 +1,14 @@
+---
+title: "Are You a Slave to Your Imagination?"
+teacher: "Ajahn Sumedho"
+language: "en"
+translation_type: "expanded_english"
+source: "YouTube Transcript to Hindi Summary with Pali - v2-combined.md"
+status: "complete"
+---
+
+# Are You a Slave to Your Imagination?
+
 Namo Tassa.
 
 So this afternoon is a time for reflection—means to listen and notice how the words that I speak affect you. They're like this: whether they inspire, confuse, or you feel averse, or you don't agree, or whatever. Be the witness to the feeling, to the result of listening to Dhamma talk on this day.

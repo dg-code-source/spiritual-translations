@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # Unshakeable शांति (Unshakeable Peace)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[Unshakeable शांति](https://docs.google.com/document/d/1fd6XHFhtR9ohB4bRsljbL74tpWswZSGlT1sdwpU6LmU/edit)**
-
 ---
 
 अजान चाह सिखाते हैं कि दुख से वास्तविक मुक्ति केवल theory पढ़ने से नहीं मिलती, बल्कि निरंतर Practice, Meditation और अपने स्वयं के Mind को गहराई से observe करने से प्राप्त होती है। सील, समाधि, और Wisdom को cultivate करके, हमें Middle Path पर चलना चाहिए, जो indulgence और आत्म-यातना के extremes से पूरी तरह दूर है। हमारा मुख्य काम अपने Defilements, विचारों और हर Experience को पूरी Awareness के साथ जाँचना है, यह समझते हुए कि दुनिया की हर चीज़ अनित्य, दुख, और अनात्म है। जब Mind स्थिर और शांत हो जाता है, तो उस Energy का उपयोग Reality को investigate करने के लिए करना चाहिए, जिससे सच्ची Insight का जन्म होता है। Ultimately, हर चीज़ से Attachment को छोड़कर और उसे let go करके ही हम अपने हृदय को उसकी Natural, चमकदार State में वापस ला सकते हैं और एक सच्ची, Unshakeable शांति का Experience कर सकते हैं।

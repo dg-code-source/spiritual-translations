@@ -174,3 +174,4 @@ On startup, reply ONLY with:
 
 Step 2 — Glossary Confirmation
 When the user provides Prompt B, list the number of entries found and await the first chunk.
+```

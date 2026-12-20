@@ -8,6 +8,7 @@ format: "markdown"
 status: "complete"
 word_count: 6572
 processed_date: "2026-10-18"
+translation_type: "summary"
 ---
 
 # Beyond Success

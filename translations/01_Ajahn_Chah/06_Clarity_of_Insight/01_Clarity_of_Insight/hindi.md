@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # Insight की स्पष्टता (Clarity of Insight)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[Insight की स्पष्टता](https://docs.google.com/document/d/1Kdn6fCh16MZsoom5ZC7jn9cIyCabuij1H6j-oPs02OI/edit)**
-
 ---
 
 इस धम्म talk में अजान ने सिखाया है कि हमें अपने mind को ''बुद्धो'' की awareness के साथ एक बच्चे की तरह प्यार और संतुलन से प्रशिक्षित करना चाहिए। जब हम समाधि के माध्यम से mind को शांत करते हैं, तो हमें यह स्पष्ट insight मिलती है कि हमारा शरीर और सभी sense objects अनित्य हैं और इनमें कोई वास्तविक self नहीं है। जैसे पानी और तेल एक बोतल में रहकर भी नहीं मिलते, वैसे ही Practice करने वाला संसार में रहता है लेकिन senses के contact का experience केवल "just that much" के रूप में करता है और naturally रूप से let go कर देता है। उठते, बैठते, चलते और यहाँ तक कि सोते हुए भी निरंतर mindfulness बनाए रखने से हमारे सभी संदेह नष्ट हो जाते हैं, और हम attachment और Defilements से मुक्त होकर mind की एक सच्ची और गहरी शांति का experience करते हैं। आए हम इस talk को सुने .

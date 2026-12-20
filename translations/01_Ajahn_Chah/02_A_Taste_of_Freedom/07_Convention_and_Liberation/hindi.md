@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # रूढ़ि और मुक्ति (Convention and Liberation)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[Convention and Liberation1](https://docs.google.com/document/d/1epIDIS5Ix6nmkMIMl7wlyS6x5EpunX3rhvdH3HeQ-jc/edit)**
-
 ---
 
 Convention और Liberation

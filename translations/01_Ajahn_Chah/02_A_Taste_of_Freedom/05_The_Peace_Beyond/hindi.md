@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # परे की शांति (The Peace Beyond)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[The Peace Beyond](https://docs.google.com/document/d/1BT-kzbqrHcCxB2W-glF7a7yJoq-WzpbmVkpjZz3TgvM/edit)**
-
 ---
 
 The Peace Beyond

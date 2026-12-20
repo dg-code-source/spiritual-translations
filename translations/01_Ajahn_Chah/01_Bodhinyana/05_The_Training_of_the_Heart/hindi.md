@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # Heart की Training (The Training of the Heart)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[Heart की Training](https://docs.google.com/document/d/16l7nMkETlr507fDLvGqageUyvkYHijIAEm_AuxGBBLo/edit)**
-
 ---
 
 अजान Chah का एक धर्म Talk

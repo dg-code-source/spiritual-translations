@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # सच्चाई के दो पहलू (The Two Faces of Reality)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[The Two faces of Reality](https://docs.google.com/document/d/1_88kw8q6_RTql6g-nI4B9uF8ZYs_h2259imMkfypB4U/edit)**
-
 ---
 
 Reality के दो चेहरे

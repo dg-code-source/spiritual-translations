@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # Sensuality की बाढ़ (The Flood of Sensuality)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[Sensuality की बाढ़](https://docs.google.com/document/d/1kIO0cwZ1HAXOil4yuH-wGQbQy_1qTm8izeEXNGPzU9U/edit)**
-
 ---
 
 इस धम्म उपदेश में, अजान चाह बहुत ही सरल और गहरी बातों के माध्यम से हमें Sensuality की बाढ़ से बाहर निकलने का रास्ता दिखाते हैं। वे समझाते हैं कि कैसे हम केवल externals को देखते हैं और worldly pleasure में ऐसे फँस जाते हैं जैसे दांतों में फँसा हुए आम के रेशे । हम जिन भी चीजों को अपना मानकर उनसे Cling करते हैं, वे हमारे लिए जन्म और दुख का कारण बन जाती हैं। भगवान बुद्ध हमें केवल Practice का path दिखा सकते हैं, लेकिन सच्ची wisdom पाने के लिए हमें खुद अपने Mind को साफ करना होगा। अब आप एक ऐसे चौराहे पर खड़े हैं जहाँ आपको खुद यह तय करना है कि आप उसी भटकाव भरे worldly रास्ते पर चलेंगे, या फिर धम्म का path चुनकर खुद को हमेशा के लिए आज़ाद करेंगे।

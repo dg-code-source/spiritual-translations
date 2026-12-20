@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # शांति का Path (The Path to Peace)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[शांति का Path](https://docs.google.com/document/d/1Jy6bycv226uAZx8L4RP1YtHfnwQeOGUxnwqye52Ewpg/edit)**
-
 ---
 
 Original English Text

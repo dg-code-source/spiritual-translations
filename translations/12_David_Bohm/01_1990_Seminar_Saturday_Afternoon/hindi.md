@@ -8,6 +8,7 @@ format: "markdown"
 status: "complete"
 word_count: 10493
 processed_date: "2026-10-18"
+translation_type: "condensed"
 ---
 
 # 1990 Seminar Saturday Afternoon Part One

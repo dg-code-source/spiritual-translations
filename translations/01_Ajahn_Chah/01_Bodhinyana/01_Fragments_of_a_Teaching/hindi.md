@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # शिक्षा के कुछ अंश (Fragments of a Teaching)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[Fragments of a Teaching](https://docs.google.com/document/d/15SKxmKmDcPpE7ILwGyfCH8iEC3ezYXa0NnjppU0dD6U/edit)**
-
 ---
 
 English

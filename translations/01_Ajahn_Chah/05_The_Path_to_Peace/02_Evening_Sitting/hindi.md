@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # शाम की Sitting (Evening Sitting)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[शाम की Sitting](https://docs.google.com/document/d/1UBg7z6hWjxnIk6Poh-ssM5Ls3vYr9kc0s4C7Rq_On6I/edit)**
-
 ---
 
 इस धम्म talk में अजान चाह यह सिखाते हैं कि सच्ची meditation सिर्फ आँखें बंद करके बैठने तक सीमित नहीं है, बल्कि यह हर पल awareness और सति का एक लगातार flow बनाए रखने के बारे में है। अपनी साँस पर focus करके हम सील, समाधि और पञ्ञा को एक साथ लाते हैं, जिससे Mind पूरी तरह शांत हो जाता है। लेकिन असली Practice तब शुरू होती है जब हम अपनी formal sitting से उठते हैं; अगर हम बाहरी दुनिया में indulge हो जाते हैं और अपनी Mindfulness खो देते हैं, तो हमारी समाधि के फल उस पेड़ की तरह मर जाते हैं जिसे बार-बार उखाड़ा गया हो। इसलिए, किलेस का अंत करने और सच्ची शांति पाने के लिए, हमें अपने Mind को हर situation में restraint और निरंतर contemplation में रखना चाहिए, ताकि हमारी awareness पानी की एक uninterrupted धारा की तरह बहती रहे। आए हम इसे सुने .

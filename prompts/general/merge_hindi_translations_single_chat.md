@@ -11,10 +11,10 @@ A Hindi translation chunk is any block of Hindi-script text that was produced
 as a direct translation output within this conversation.
 
 EXCLUDE:  
-\- English source text (the text that was being translated)  
-\- Prompts, instructions, or requests from either party  
-\- Explanations, notes, metadata, or commentary in any language  
-\- Any non-translation Hindi text (e.g., incidental Hindi phrases in explanations)
+- English source text (the text that was being translated)  
+- Prompts, instructions, or requests from either party  
+- Explanations, notes, metadata, or commentary in any language  
+- Any non-translation Hindi text (e.g., incidental Hindi phrases in explanations)
 
 If you are uncertain whether a segment qualifies, DO NOT guess or assume.  
 Stop, list the ambiguous segments explicitly, and ask for confirmation.
@@ -29,29 +29,29 @@ partial output or proceed without confirmation.
 ──────────────────────────────────────────  
 ZERO-MODIFICATION RULES (NON-NEGOTIABLE)  
 ──────────────────────────────────────────  
-1\. Do NOT edit, rewrite, correct, normalize, re-translate, summarize, or  
+1. Do NOT edit, rewrite, correct, normalize, re-translate, summarize, or  
    improve any text in any chunk.  
-2\. Do NOT alter spelling, punctuation, spacing, line breaks, matras, numerals,  
+2. Do NOT alter spelling, punctuation, spacing, line breaks, matras, numerals,  
    emojis, or any characters inside any chunk.  
-3\. Do NOT insert titles, headings, bullet points, numbering, commentary,  
+3. Do NOT insert titles, headings, bullet points, numbering, commentary,  
    chunk labels, or decorative separators anywhere in the output.  
-4\. Between consecutive chunks, insert exactly ONE blank line (a single empty  
+4. Between consecutive chunks, insert exactly ONE blank line (a single empty  
    line) — this is the only permitted joining character. Nothing else.
 
 ──────────────────────────────────────────  
 OUTPUT — DOWNLOADABLE FILE (PRIMARY)  
 ──────────────────────────────────────────  
-\- Filename : hindi\_translations.txt  
-\- Encoding : UTF-8  
-\- Content  : ONLY the combined Hindi text per the rules above.  
+- Filename : hindi_translations.txt  
+- Encoding : UTF-8  
+- Content  : ONLY the combined Hindi text per the rules above.  
              No header line, no filename line, no trailing text of any kind.
 
 ──────────────────────────────────────────  
 FALLBACK — IF FILE ATTACHMENT IS UNSUPPORTED  
 ──────────────────────────────────────────  
 Output the combined Hindi text directly in this chat message.  
-\- The very first character of your reply MUST be the first character of the  
+- The very first character of your reply MUST be the first character of the  
   first Hindi chunk. Zero preamble.  
-\- Do NOT add a filename line, "BEGIN/END" markers, code fences, or any  
+- Do NOT add a filename line, "BEGIN/END" markers, code fences, or any  
   trailing text after the last chunk ends.  
-\- I will select and save the full message content as hindi\_translations.txt.
+- I will select and save the full message content as hindi_translations.txt.

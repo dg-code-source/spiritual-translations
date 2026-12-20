@@ -27,27 +27,27 @@ Emit `===NEXT===`
 
 Emit `===PROMPT===`
 
-**\[Insert Bold Section 1:]**
-\[Insert synthesized prose that seamlessly flows into] "\[insert exact original English quote from section 1]" .  
+**[Insert Bold Section 1:]**
+[Insert synthesized prose that seamlessly flows into] "[insert exact original English quote from section 1]" .  
 
-\[Continue narrative connecting to the next quote] "\[insert second exact quote]" .
+[Continue narrative connecting to the next quote] "[insert second exact quote]" .
 
-\[Continue narrative connecting to the next quote] "\[insert third exact quote]" .
+[Continue narrative connecting to the next quote] "[insert third exact quote]" .
 
-\[Continue narrative connecting to the next quote] "\[insert fourth exact quote]" .
+[Continue narrative connecting to the next quote] "[insert fourth exact quote]" .
 
-\[Continue narrative connecting to the next quote] "\[insert fifth exact quote]" .
+[Continue narrative connecting to the next quote] "[insert fifth exact quote]" .
 
-\[Concluding sentence for this thematic section].
+[Concluding sentence for this thematic section].
 
 Emit `===NEXT===`
 
 Emit `===PROMPT===`
 
-**\[Insert Bold Section 2:]**
-\[Insert synthesized prose for the second section] "\[insert exact original English quote from section 2]" .  \[Continue narrative...]
+**[Insert Bold Section 2:]**
+[Insert synthesized prose for the second section] "[insert exact original English quote from section 2]" .  [Continue narrative...]
 
-\---
+---
 
 **Input Text:**
 
@@ -224,7 +224,7 @@ Rules (must follow):
 
 * Remove timestamps if present.
 * Remove filler words ("um", "uh", "you know", "like" used as filler) and accidental repetitions ("we we", "the the", "and and") only when they add no meaning.
-* Remove any works present in `\[ ]` (\[clears throat], \[laughter], \[snorts]) including the brackets.
+* Remove any works present in `[ ]` ([clears throat], [laughter], [snorts]) including the brackets.
 * If context is provided, correct clearly misspelled or misheard words and proper nouns using that context.
 * Do not add, remove, reorder, or substitute content words beyond the above. Do not fix wording, grammar, or style.
 * Do not paraphrase, summarize, explain, or infer missing content.
@@ -299,39 +299,39 @@ Emit `===NEXT===`
 
 Emit `===PROMPT===`
 
-## \[Section Title:]
+## [Section Title:]
 
-### \[Sub-section Title:]
+### [Sub-section Title:]
 
-\[Original transcript text...]
+[Original transcript text...]
 
-### \[Sub-section Title:]
+### [Sub-section Title:]
 
-\[Original transcript text...]
+[Original transcript text...]
 
-### \[Sub-section Title:]
+### [Sub-section Title:]
 
-\[Original transcript text...]
+[Original transcript text...]
 
-### \[Sub-section Title:]
+### [Sub-section Title:]
 
-\[Original transcript text...]
+[Original transcript text...]
 
-### \[Sub-section Title:]
+### [Sub-section Title:]
 
-\[Original transcript text...]
+[Original transcript text...]
 
 Emit `===NEXT===`
 
 Emit `===PROMPT===`
 
-## \[Next Section Title:]
+## [Next Section Title:]
 
-### \[Sub-section Title:]
+### [Sub-section Title:]
 
-\[Original transcript text...]
+[Original transcript text...]
 
-\---
+---
 
 **Input Text:**
 {{previous}}

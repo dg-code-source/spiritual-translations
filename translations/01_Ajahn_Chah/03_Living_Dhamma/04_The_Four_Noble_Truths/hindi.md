@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # चार आर्य सत्य (The Four Noble Truths)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[चार आर्य सत्य](https://docs.google.com/document/d/1KtAie6xcPRPr-wWTJUazMqt1-6l5PUwy-u6FflsA64s/edit)**
-
 ---
 
 यह शिक्षा अजान चाह की सबसे महत्वपूर्ण और direct देशनाओं में से एक है. इसमें वह बहुत ही सरल शब्दों में बताते हैं कि दुख कैसे उत्पन्न होता है और हम इससे कैसे मुक्त हो सकते हैं. यह कोई किताबी ज्ञान नहीं है, बल्कि हमारे Mind और शरीर के भीतर धम्म को देखने की एक स्पष्ट Practice है.

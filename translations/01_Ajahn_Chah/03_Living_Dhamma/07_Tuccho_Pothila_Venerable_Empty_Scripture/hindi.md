@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # तुच्छो पोथिल - Venerable Empty-Scripture
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[तुच्छो पोथिल - Venerable Empty-Scripture](https://docs.google.com/document/d/1w7DrgAkw6dAXuTZJAWaB9WuvS_5weDEsRcQbnK0tH7Y/edit)**
-
 ---
 
 यह बहुत ही गहरा और प्रेरक उपदेश अजान चाह द्वारा दिया गया है.
@@ -138,8 +133,6 @@ Mind को observe करना बिल्कुल ऐसा ही है. 
 ...सील-धम्म7 सील-धम्म: गुण की Practice.
 
 ... wisdom8 सील, समाधि, पञ्ञा.
-
-________________
 
 ---
 

@@ -14,23 +14,23 @@ Analyze the provided Markdown (`.md`) source text section by section. For **ever
 
 **Output Example Format:**
 
-**\[Insert Bold Section 1:]**
-\[Insert synthesized prose that seamlessly flows into] "\[insert exact original English quote from section 1]" .  
+**[Insert Bold Section 1:]**
+[Insert synthesized prose that seamlessly flows into] "[insert exact original English quote from section 1]" .  
 
-\[Continue narrative connecting to the next quote] "\[insert second exact quote]" .
+[Continue narrative connecting to the next quote] "[insert second exact quote]" .
 
-\[Continue narrative connecting to the next quote] "\[insert third exact quote]" .
+[Continue narrative connecting to the next quote] "[insert third exact quote]" .
 
-\[Continue narrative connecting to the next quote] "\[insert fourth exact quote]" .
+[Continue narrative connecting to the next quote] "[insert fourth exact quote]" .
 
-\[Continue narrative connecting to the next quote] "\[insert fifth exact quote]" .
+[Continue narrative connecting to the next quote] "[insert fifth exact quote]" .
 
-\[Concluding sentence for this thematic section].
+[Concluding sentence for this thematic section].
 
-**\[Insert Bold Section 2:]**
-\[Insert synthesized prose for the second section] "\[insert exact original English quote from section 2]" .  \[Continue narrative...]
+**[Insert Bold Section 2:]**
+[Insert synthesized prose for the second section] "[insert exact original English quote from section 2]" .  [Continue narrative...]
 
-\---
+---
 
 **Input Text:**
 

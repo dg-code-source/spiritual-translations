@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # सावधान रहने के विषय में (About Being Careful)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[सावधान रहने के विषय में](https://docs.google.com/document/d/1JwPz5VRUYGXIprA19PsG7k_0NywvkETejHH43TwO0HI/edit)**
-
 ---
 
 अजान चाह का यह धम्म उपदेश हमें जीवन में सच में सावधान और Mindful रहने की शिक्षा देता है. असली meditation केवल आंखें बंद करके बैठना नहीं है, बल्कि हर पल अपने Mind और शरीर के अनित्य Nature को clearly देखना और wisdom विकसित करना है. बुढ़ापा और शरीर का दुख हमारे लिए देवदूत की तरह हैं, जो हमें बताते हैं कि इस worldly जीवन में कुछ भी हमारा permanent self नहीं है. दान या अच्छे कर्म केवल कुछ प्राप्त करने की चाहत से नहीं, बल्कि स्वार्थ, Defilements और Clinging को Let go करने के लिए किए जाने चाहिए, क्योंकि यही निब्बान का सच्चा मार्ग है. दुनिया की सारी उपलब्धियां अंततः केवल मिट्टी के ढेर की तरह हैं, इसलिए चाहे जीवन में happiness हो या unhappiness, हमें किसी भी चीज़ से attachment नहीं रखना चाहिए और हमेशा सही awareness के साथ अपने path पर स्थिर रहना चाहिए. आए हुमए इसे सुने.

@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # दुनिया को जानना (Knowing the World)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[दुनिया को जानना - done](https://docs.google.com/document/d/1e1iUefu0jOxDlj3OTz8gXxUWOX-PYJ5hlmq4SPOLfdQ/edit)**
-
 ---
 
 अजान Chah का यह उपदेश हमें सिखाता है कि दुनिया को clearly जानने का असली मतलब अपने ही Mind और उसके आरोम को समझना है. वे इस बात पर जोर देते हैं कि हर experience के साथ हमें बस यह याद रखना चाहिए कि "this is uncertain." हमारी Practice का लक्ष्य केवल Mind को control करना नहीं, बल्कि ऐसी Mindfulness और Wisdom विकसित करना है जो सच को देख सके. जब हम 'मैं' और 'मेरा' के Attachment में फस जाते हैं, तो Becoming पैदा होता है जो हमें जन्म और दुख के cycle में बांध देता है. असली शांति बाहरी चीजों को बदलने में नहीं, बल्कि वर्तमान में अपनी Awareness बनाए रखने और हर स्थिति को Letting go करने में है. आए हम इस talk को सुने .
@@ -268,8 +263,6 @@ So should we not listen to the Dhamma? We should, but then we should put the kno
 A lot of talk - you're probably tired by now. Do you have any questions? Well, you probably do.... You should have awareness in letting go. Things flow by and you let them go, but not in a dull, indifferent manner, without seeing what is happening. There has to be mindfulness. All the things I've been saying are pointing to having mindfulness protecting you at all times. It means practising with wisdom, not with delusion. Then we will gain true knowledge as wisdom becomes bold and keeps increasing.
 
 बहुत सारी बातें - अब तक आप शायद थक गए होंगे. क्या आपके कोई प्रश्न हैं? खैर, आपके पास शायद होंगे.... आपको let go करने में awareness होनी चाहिए. चीजें बहती रहती हैं और आप उन्हें let go कर देते हैं, लेकिन सुस्त, उदासीन तरीके से नहीं, यह देखे बिना कि क्या हो रहा है. वहाँ mindfulness होनी चाहिए. मैं जो भी कह रहा हूँ, वह हर समय आपकी रक्षा करने वाली mindfulness की ओर इशारा कर रहा है. इसका मतलब wisdom के साथ Practice करना है, delusion के साथ नहीं. फिर हम सच्चा knowledge प्राप्त करेंगे क्योंकि wisdom bold हो जाएगी और बढ़ती रहेगी.
-
-________________
 
 Chunk translation complete. Please provide the next chunk of text you would like me to translate.
 

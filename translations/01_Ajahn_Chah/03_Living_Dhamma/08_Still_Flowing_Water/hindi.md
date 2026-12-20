@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # Still, बहता हुआ पानी (Still, Flowing Water)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[Still, बहता हुआ पानी](https://docs.google.com/document/d/1pRAtNmAcdEvTmSA95LtcxGnKtAEWtOx6jFtK9DJAdfY/edit)**
-
 ---
 
 यह अजान चाह का एक बहुत ही profound धम्म talk है, जिसका नाम 'Still, बहता हुआ पानी' है.

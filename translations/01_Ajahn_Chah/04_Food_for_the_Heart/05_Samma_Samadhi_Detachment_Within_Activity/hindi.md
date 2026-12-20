@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # सम्मा समाधि - Activity के भीतर Detachment
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[सम्मा समाधि - Activity के भीतर Detachment](https://docs.google.com/document/d/1gRuS8qYybab0gJjHviyl6SIBrENHMkcPru_Nwezlp8A/edit)**
-
 ---
 
 Original English Text

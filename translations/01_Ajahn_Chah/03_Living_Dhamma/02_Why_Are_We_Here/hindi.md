@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # हम यहाँ क्यों हैं? (Why Are We Here?)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[हम यहाँ क्यों हैं ](https://docs.google.com/document/d/1-25Dr-8M9Db5b4x4XxYEZ26Rntz-6l3_r3n5JWmVkKk/edit)**
-
 ---
 
 परिचय: हम यहाँ क्यों हैं?

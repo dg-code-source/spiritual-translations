@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # ध्यान का अभ्यास बस इसे करें (Just Do It!)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[ध्यान का अभ्यास  बस इसे करें](https://docs.google.com/document/d/1Yht9scKqFcnFRPNKWi0wKsIR6EQnjUaB2c595xT6klY/edit)**
-
 ---
 
 बस इसे करें! (Just Do It!)

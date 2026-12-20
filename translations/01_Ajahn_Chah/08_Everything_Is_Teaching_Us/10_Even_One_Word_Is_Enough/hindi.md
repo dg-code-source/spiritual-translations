@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # एक शब्द भी काफी है (Even One Word Is Enough)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[एक शब्द भी काफी है - done](https://docs.google.com/document/d/1f28exlYh4glaQHKioTzEPalSYzKcrk2rP4Nf1SiT1wU/edit)**
-
 ---
 
 अजान चाह हमें सिखाते हैं कि धम्म सिखाने के लिए Skillful means बहुत ज़रूरी हैं। यह एक Apple की तरह है; जब तक आप उसे खाएंगे नहीं, आप उसका Flavour नहीं जान सकते, ठीक वैसे ही धम्म को भी केवल सुनने के बजाय Practice करना पड़ता है। लोग अक्सर Future की चिंता करते हैं जैसे Earthquakes या Communists का आना, लेकिन असली Quake तो हमारे Mind के अंदर है जो हमें हर पल विचलित करता है। हमें "मैं" और "मेरा" जैसे Conventions को छोड़कर Present moment में Aware रहना चाहिए और समझना चाहिए कि ये नाम केवल सांसारिक व्यवहार के लिए हैं। अंत में, जब हम Death को नियमित रूप से Recollect करते हैं, तब हमें धम्म के Practice के लिए असली Devotion मिलती है और हम उस अमतधम्म के Realization की ओर बढ़ते हैं जहाँ सारा दुख समाप्त हो जाता है। आए हम इस talk को सुने .
@@ -332,8 +327,6 @@ If you were to violate the law of the land and be sentenced to death, you would 
 If you are aware of this death sentence, you will want to find a solution. Generally, people don't like to hear such talk. Doesn't that mean they are far from the true Dhamma? The Buddha urged us to recollect death, but people get upset by such talk. That's the kamma of beings. They do have some knowledge of this fact, but the knowledge isn't yet clear.
 
 यदि आप इस मौत की सजा के प्रति Aware हैं, तो आप एक Solution खोजना चाहेंगे। आमतौर पर, लोग ऐसी बातें सुनना पसंद नहीं करते। क्या इसका मतलब यह नहीं है कि वे सच्चे धम्म से दूर हैं? भगवान बुद्ध ने हमें मृत्यु को Recollect करने का आग्रह किया, लेकिन लोग ऐसी बातों से परेशान हो जाते हैं। वह प्राणियों का कर्म है। उन्हें इस तथ्य का कुछ ज्ञान तो है, लेकिन ज्ञान अभी Clear नहीं है।
-
-________________
 
 Would you like me to translate another text or go into more detail about a specific part of this talk?
 

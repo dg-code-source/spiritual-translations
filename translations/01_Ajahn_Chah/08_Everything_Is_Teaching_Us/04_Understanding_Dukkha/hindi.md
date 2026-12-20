@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # दुख को समझना (Understanding Dukkha)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[दुख को समझना](https://docs.google.com/document/d/1R0BsYHF7esxKZZhpYTyoStfdDopyXeNCBqdpNygZsFU/edit)**
-
 ---
 
 इस शिक्षा में, अजान चाह हमें समझाते हैं कि हम जन्म, बुढ़ापे और मृत्यु के पिंजरे में कैद हैं, जहाँ हमारी अंधी तृष्णा और हर चीज से attachment हमारे दुख का मुख्य कारण है. हम ignorance में गोबर के ढेर जैसी worldly चीजों को मूल्यवान मानकर पकड़ कर रखते हैं और सच्ची wisdom को अनदेखा कर देते हैं. भगवान बुद्ध का Practice हमें यह सिखाता है कि हमें अपने Mind में उत्पन्न होने वाली हर happiness और unhappiness को गहराई से contemplate करना चाहिए. जब हम यह देख लेते हैं कि हर experience केवल उत्पन्न हो रहा है और समाप्त हो रहा है, तो हम धीरे-धीरे इन चीजों को छोड़ना शुरू कर देते हैं. अंतिम लक्ष्य केवल अच्छा इंसान बनना नहीं है, बल्कि अच्छे और बुरे दोनों प्रकार के सांसारिक ईंधन से attachment खत्म करके, जन्म और becoming के cycle को पूरी तरह से तोड़ना है, ताकि हम सच्ची शांति और Enlightenment प्राप्त कर सकें. आए हम इस talk को सुने.

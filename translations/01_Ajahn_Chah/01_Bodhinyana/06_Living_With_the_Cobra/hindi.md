@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # कोबरा के साथ जीना (Living With the Cobra)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[Living With The Cobra](https://docs.google.com/document/d/1tO5ddUn7rkk4L8AesO-t5acBz5_aWEBMhkuKZZOOvys/edit)**
-
 ---
 
 Living With The Cobra

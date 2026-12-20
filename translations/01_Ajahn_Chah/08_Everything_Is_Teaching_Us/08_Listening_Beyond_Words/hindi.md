@@ -12,11 +12,6 @@ style: "Hinglish (Forest Monk register)"
 
 # शब्दों के पार सुनना (Listening Beyond Words)
 
-> [!NOTE]
-> **मूल Google Doc स्रोत (Original Google Doc Source)**
-> यह पूर्ण अनुवाद निम्नलिखित Google Doc से सीधे सिंक किया गया है:
-> - 📄 **[शब्दों के पार सुनना - done](https://docs.google.com/document/d/1iRE4W4hfhibaMyKuU6uS6oK_pDqZfaO_jUszTrY7Okk/edit)**
-
 ---
 
 Original English Text
@@ -78,8 +73,6 @@ Let's consider: For what purpose are we living? What do we want from our work? W
 Whenever we work with the desire for something, we suffer. Check this out.
 
 जब भी हम किसी चीज़ की इच्छा के साथ काम करते हैं, तो हम दुख पाते हैं. इसे जाँच कर देखें.
-
-________________
 
 ---
 

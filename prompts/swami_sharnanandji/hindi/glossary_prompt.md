@@ -1,26 +1,26 @@
 # Hindi Simplification — Reference Glossary
 
-> \*\*This file is a lookup reference. Do NOT process it line by line — only consult it
-> when replacing a specific word during simplification.\*\*
+> **This file is a lookup reference. Do NOT process it line by line — only consult it
+> when replacing a specific word during simplification.**
 >
-> \*\*Ladder Step markers:\*\* blank = Khari Boli (default) | `U` = Urdu | `E` = English | `H` = Hinglish
+> **Ladder Step markers:** blank = Khari Boli (default) | `U` = Urdu | `E` = English | `H` = Hinglish
 >
-> \*\*Morphological derivatives\*\* of listed roots (e.g., X-जनित, X-पूर्वक, नि+X) are
+> **Morphological derivatives** of listed roots (e.g., X-जनित, X-पूर्वक, नि+X) are
 > auto-handled by the Derivation Rule in the instructions file — do not look for them here.
 >
-> \*\*If a word is listed here, use the listed alternative.
-> If not listed, apply the Vocabulary Priority Ladder from the instructions.\*\*
+> **If a word is listed here, use the listed alternative.
+> If not listed, apply the Vocabulary Priority Ladder from the instructions.**
 
-\---
+---
 
 ## How to Add New Words
 
 When a ⚠️ flagged word is confirmed, add it to the appropriate section below in the format:
 `| नया शब्द | सरल विकल्प | (marker or blank) |`
 
-\---
+---
 
-### 1\. वेदान्त / अध्यात्म दर्शन
+### 1. वेदान्त / अध्यात्म दर्शन
 
 |शब्द|सरल हिंदी विकल्प||
 |-|-|-|
@@ -107,9 +107,9 @@ When a ⚠️ flagged word is confirmed, add it to the appropriate section below
 
 
 
-\---
+---
 
-### 2\. साधना / आध्यात्मिक अभ्यास
+### 2. साधना / आध्यात्मिक अभ्यास
 
 |शब्द|सरल हिंदी विकल्प||
 |-|-|-|
@@ -154,9 +154,9 @@ When a ⚠️ flagged word is confirmed, add it to the appropriate section below
 
 
 
-\---
+---
 
-### 3\. मन / बुद्धि / इन्द्रियाँ
+### 3. मन / बुद्धि / इन्द्रियाँ
 
 |शब्द|सरल हिंदी विकल्प||
 |-|-|-|
@@ -186,9 +186,9 @@ When a ⚠️ flagged word is confirmed, add it to the appropriate section below
 |चित्त|मन|Khari Boli|
 |स्थिरता|stability|English|
 
-\---
+---
 
-### 4\. अनुभव / भावावस्था
+### 4. अनुभव / भावावस्था
 
 |शब्द|सरल हिंदी विकल्प||
 |-|-|-|
@@ -235,9 +235,9 @@ When a ⚠️ flagged word is confirmed, add it to the appropriate section below
 |खिन्नता|frustration|English|
 |निर्मल|साफ़|Khari Boli|
 
-\---
+---
 
-### 5\. दर्शन / तर्क / नैतिकता + शास्त्रीय संयोजक
+### 5. दर्शन / तर्क / नैतिकता + शास्त्रीय संयोजक
 
 > Classical connectors (यद्यपि, अतः, किन्तु, कदापि, अपितु, आदि) are included here.
 
@@ -277,9 +277,9 @@ When a ⚠️ flagged word is confirmed, add it to the appropriate section below
 |समता|equanimity|Khari Boli|
 |विषमता|भेदभाव|Khari Boli|
 
-\---
+---
 
-### 6\. कर्म / कर्त्तव्य / आचरण
+### 6. कर्म / कर्त्तव्य / आचरण
 
 |शब्द|सरल हिंदी विकल्प||
 |-|-|-|
@@ -318,9 +318,9 @@ When a ⚠️ flagged word is confirmed, add it to the appropriate section below
 |भोक्ता भाव|"मैं भोगने वाला हूँ" की feeling|Hinglish|
 |पुरुषार्थ|effort|English|
 
-\---
+---
 
-### 7\. सामान्य कठिन शब्द
+### 7. सामान्य कठिन शब्द
 
 |शब्द|सरल हिंदी विकल्प||
 |-|-|-|
@@ -397,9 +397,9 @@ When a ⚠️ flagged word is confirmed, add it to the appropriate section below
 |स्थाई|permanent|English|
 |सुगम|आसान|Urdu|
 
-\---
+---
 
-### 8\. सांसारिक / भौतिक जीवन
+### 8. सांसारिक / भौतिक जीवन
 
 |शब्द|सरल हिंदी विकल्प||
 |-|-|-|
@@ -450,11 +450,11 @@ When a ⚠️ flagged word is confirmed, add it to the appropriate section below
 |सार्थकता|असली मकसद|Khari Boli|
 |परस्पर|आपस में|Khari Boli|
 
-\---
+---
 
-### 9\. Retained / Preserved Terms
+### 9. Retained / Preserved Terms
 
-> These terms are \*\*kept as-is\*\* in the rewrite. Add a brief inline clarification only on first use per session (tracked via Session State).
+> These terms are **kept as-is** in the rewrite. Add a brief inline clarification only on first use per session (tracked via Session State).
 
 |शब्द|टिप्पणी|
 |-|-|
@@ -474,11 +474,11 @@ When a ⚠️ flagged word is confirmed, add it to the appropriate section below
 |अहेतुक|Use: बिना कारण|
 |निस्संदेहता|Use: बिना शक की अवस्था|
 
-\---
+---
 
-### 10\. विशेष जटिल दार्शनिक पद
+### 10. विशेष जटिल दार्शनिक पद
 
 |शब्द|सरल हिंदी विकल्प||
 |-|-|-|
 
-\---
+---
