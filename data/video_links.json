@@ -527,6 +527,22 @@
       "duration": "17:32"
     }
   ],
+  "02-ajahn-sumedho/08-relaxed-attention": [
+    {
+      "id": "k-eNIWhKqh0",
+      "title": "Ajahn Sumedho Relaxed Attention (Hindi AI translation)",
+      "kind": "video",
+      "duration": "1:01:10",
+      "label": "Hindi (1:01:10)"
+    },
+    {
+      "id": "-9BVviQb08I",
+      "title": "Ajahn Sumedho Relaxed Attention",
+      "kind": "video",
+      "duration": "1:13:21",
+      "label": "English (1:13:21)"
+    }
+  ],
   "02-ajahn-sumedho/10-samma-samadhi": [
     {
       "id": "0vSBgmGeLcw",
@@ -757,6 +773,14 @@
       "title": "8 सांसारिक धर्म - Jetsunma Tenzin Palmo",
       "kind": "video",
       "duration": "10:50"
+    }
+  ],
+  "14-life-of-buddha/01-20-stories-of-the-buddha": [
+    {
+      "id": "F890Zi8Icsc",
+      "title": "Life of Buddha (Hindi AI generated)",
+      "kind": "video",
+      "duration": "2:54:22"
     }
   ],
   "15-canonical-events/01-the-mango-tree-aam-ka-ped": [
