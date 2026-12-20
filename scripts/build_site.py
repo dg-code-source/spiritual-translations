@@ -285,6 +285,7 @@ def page_shell(title: str, rel_root: str, body_html: str, is_reader: bool = Fals
       <button class="btn" data-set-theme="light">Light</button>
       <button class="btn" data-set-theme="sepia">Sepia</button>
       <button class="btn" data-set-theme="dark">Dark</button>
+      <a class="btn" href="https://dg-code-source.github.io/">All Libraries</a>
       <a class="btn" href="https://github.com/dg-code-source/spiritual-translations" target="_blank" rel="noopener">GitHub</a>
     </div>
   </div>
