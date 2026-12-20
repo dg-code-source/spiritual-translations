@@ -16,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TR_DIR = ROOT / "translations"
 ASSETS_SRC = ROOT / "site_assets"
+VIDEO_LINKS_PATH = ROOT / "data" / "video_links.json"
 OUT = ROOT / "_site"
 REPO_BLOB_BASE = "https://github.com/dg-code-source/spiritual-translations/blob/main"
 SITE_TITLE = "Spiritual Translations"
@@ -309,6 +310,10 @@ def build():
     collections_data = []
     all_talks = []
     total_words = 0
+    video_links = {}
+    if VIDEO_LINKS_PATH.exists():
+        video_links = json.loads(VIDEO_LINKS_PATH.read_text(encoding="utf-8"))
+    linked_talks_count = 0
 
     for coll_dir in sorted(p for p in TR_DIR.iterdir() if p.is_dir()):
         coll_slug = slugify(coll_dir.name)
@@ -370,6 +375,9 @@ def build():
             badge_cls, badge_lbl = status_badge(status, ttype)
             read_min = max(1, round(max(v["words"] for v in langs.values()) / 190))
 
+            vids = video_links.get(talk_slug, [])
+            if vids:
+                linked_talks_count += 1
             talk = {
                 "id": talk_slug,
                 "url": f"t/{talk_slug}/index.html",
@@ -386,6 +394,7 @@ def build():
                 "translation_type": ttype,
                 "badge_cls": badge_cls,
                 "badge_lbl": badge_lbl,
+                "videos": vids,
                 "_langs": langs,
             }
             talks_in_coll.append(talk)
@@ -460,6 +469,40 @@ def build():
         elif talk["badge_lbl"] in ("Summary", "Condensed"):
             warning_note = f'<div class="toc-box" style="background:var(--badge-info-bg);color:var(--badge-info-fg);"><strong>{talk["badge_lbl"]} edition:</strong> This Hindi file is a {talk["badge_lbl"].lower()} rendering rather than a verbatim line-by-line translation.</div>'
 
+        video_html = ""
+        if talk["videos"]:
+            v0 = talk["videos"][0]
+            v0_url = f"https://www.youtube.com/shorts/{v0['id']}" if v0.get("kind") == "short" else f"https://www.youtube.com/watch?v={v0['id']}"
+            vtabs = ""
+            if len(talk["videos"]) > 1:
+                btns = []
+                for vi, vv in enumerate(talk["videos"]):
+                    act = " active" if vi == 0 else ""
+                    lbl = vv.get("label") or f"Video {vi+1}"
+                    btns.append(
+                        f'<button type="button" class="btn{act}" data-video-id="{html.escape(vv["id"], quote=True)}" '
+                        f'data-video-title="{html.escape(vv["title"], quote=True)}" '
+                        f'data-video-kind="{html.escape(vv.get("kind", "video"), quote=True)}" '
+                        f'data-video-dur="{html.escape(vv.get("duration", ""), quote=True)}">{html.escape(lbl)}</button>'
+                    )
+                vtabs = f'<div class="video-tabs">{"".join(btns)}</div>'
+            video_label = "Watch & Listen on YouTube" if v0.get("kind") != "short" else "Watch Short on YouTube"
+            video_html = (
+                f'<section class="video-card">'
+                f'<div class="video-card-head">'
+                f'<span class="video-card-title">▶ {video_label}</span>'
+                f'<a class="btn video-ext-link" href="{html.escape(v0_url, quote=True)}" target="_blank" rel="noopener">Open on YouTube ↗</a>'
+                f'</div>'
+                f'{vtabs}'
+                f'<div class="video-frame-wrap{" is-short" if v0.get("kind") == "short" else ""}" '
+                f'data-video-id="{html.escape(v0["id"], quote=True)}" '
+                f'data-video-title="{html.escape(v0["title"], quote=True)}" '
+                f'data-video-kind="{html.escape(v0.get("kind", "video"), quote=True)}" '
+                f'data-video-dur="{html.escape(v0.get("duration", ""), quote=True)}"></div>'
+                f'<p class="video-caption">{html.escape(v0["title"])}{(" · " + html.escape(v0["duration"])) if v0.get("duration") else ""}</p>'
+                f'</section>'
+            )
+
         body = (
             f'<main class="reader-shell">'
             f'<div class="reader-header">'
@@ -474,6 +517,7 @@ def build():
             f'</div>'
             f'</div>'
             f'{warning_note}'
+            f'{video_html}'
             f'<div class="lang-bar">{"".join(lang_btns)}</div>'
             f'{toc_html}'
             f'<section class="panes">{"".join(panes_html)}</section>'
@@ -505,12 +549,18 @@ def build():
                 search_blob = html.escape(f"{t['title']} {t['hindi_title']} {t['teacher']} {t['collection_name']} {t['book']} {' '.join(t['lang_keys'])} {t['badge_lbl']}".lower(), quote=True)
                 lbadges = "".join(f'<span class="badge badge-lang">{LANG_LABELS.get(k, k)}</span>' for k in t["lang_keys"])
                 hi_line = f'<div class="talk-hi-title">{html.escape(t["hindi_title"])}</div>' if t["hindi_title"] else ""
+                vbadge = ""
+                has_v = "1" if t["videos"] else "0"
+                if t["videos"]:
+                    vk = "Short" if all(v.get("kind") == "short" for v in t["videos"]) else ("Videos" if len(t["videos"]) > 1 else "Video")
+                    vbadge = f'<span class="badge badge-video">▶ {vk}</span>'
                 cards.append(
-                    f'<a class="talk-card" href="{t["url"]}" data-search="{search_blob}" data-status="{t["badge_lbl"].lower()}">'
+                    f'<a class="talk-card" href="{t["url"]}" data-search="{search_blob}" data-status="{t["badge_lbl"].lower()}" data-has-video="{has_v}">'
                     f'<div class="talk-title">{html.escape(t["title"])}</div>'
                     f'{hi_line}'
                     f'<div class="talk-meta">'
                     f'<span class="badge {t["badge_cls"]}">{t["badge_lbl"]}</span>'
+                    f'{vbadge}'
                     f'{lbadges}'
                     f'<span>~{t["read_min"]} min</span>'
                     f'</div>'
@@ -532,6 +582,7 @@ def build():
         f'<div class="stats-row">'
         f'<div class="stat"><strong>{len(collections_data)}</strong><span>Collections</span></div>'
         f'<div class="stat"><strong>{len(all_talks)}</strong><span>Teachings</span></div>'
+        f'<div class="stat"><strong>{linked_talks_count}</strong><span>With Video</span></div>'
         f'<div class="stat"><strong>{total_words/1e6:.2f}M</strong><span>Words</span></div>'
         f'</div>'
         f'</section>'
@@ -550,6 +601,8 @@ def build():
         f'<button class="btn" data-filter-status="summary">Summary</button>'
         f'<button class="btn" data-filter-status="condensed">Condensed</button>'
         f'<button class="btn" data-filter-status="partial">Partial</button>'
+        f'<span style="color:var(--border)">|</span>'
+        f'<button class="btn" data-filter-video="yes">▶ Has Video ({linked_talks_count})</button>'
         f'</div>'
         f'<div id="result-meta" class="result-meta"></div>'
         f'</div>'

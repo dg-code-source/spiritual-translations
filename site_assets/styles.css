@@ -351,6 +351,109 @@ a:hover { text-decoration: underline; }
 .badge-ok { background: var(--badge-complete-bg); color: var(--badge-complete-fg); }
 .badge-warn { background: var(--badge-warn-bg); color: var(--badge-warn-fg); }
 .badge-info { background: var(--badge-info-bg); color: var(--badge-info-fg); }
+.badge-video { background: #fdecec; color: #a82020; }
+[data-theme="dark"] .badge-video { background: #3b1e1e; color: #f0a1a1; }
+
+/* YouTube Video Embed Section */
+.video-card {
+  max-width: calc(var(--read-width) + 5rem);
+  margin: 0 auto 1.6rem;
+  padding: 1rem 1.15rem 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+.video-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+}
+.video-card-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 600;
+  color: var(--text);
+}
+.video-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.75rem;
+}
+.video-frame-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #0f0e0d;
+}
+.video-frame-wrap.is-short {
+  max-width: 340px;
+  aspect-ratio: 9 / 16;
+  margin: 0 auto;
+}
+.video-facade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  background: #0f0e0d;
+  display: grid;
+  place-items: center;
+}
+.video-facade img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.88;
+  transition: opacity 0.2s, transform 0.25s;
+}
+.video-facade:hover img { opacity: 1; transform: scale(1.02); }
+.play-btn {
+  position: relative;
+  z-index: 2;
+  width: 66px;
+  height: 46px;
+  border-radius: 12px;
+  background: rgba(190, 32, 32, 0.92);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  transition: transform 0.15s, background 0.15s;
+}
+.video-facade:hover .play-btn { transform: scale(1.07); background: #d42626; }
+.play-btn::after {
+  content: "";
+  border-style: solid;
+  border-width: 9px 0 9px 16px;
+  border-color: transparent transparent transparent #fff;
+  margin-left: 3px;
+}
+.video-frame-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.video-caption {
+  margin: 0.55rem 0 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-align: center;
+}
 
 /* Reader Page */
 .reader-shell {

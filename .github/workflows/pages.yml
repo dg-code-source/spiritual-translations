@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "translations/**"
+      - "data/**"
       - "site_assets/**"
       - "scripts/build_site.py"
       - ".github/workflows/pages.yml"

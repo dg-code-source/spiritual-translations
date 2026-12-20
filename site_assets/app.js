@@ -97,16 +97,70 @@
     });
   }
 
+  // YouTube lazy-load player & multi-video switcher
+  const videoCard = document.querySelector(".video-card");
+  if (videoCard) {
+    const wrap = videoCard.querySelector(".video-frame-wrap");
+    const extLink = videoCard.querySelector(".video-ext-link");
+    const caption = videoCard.querySelector(".video-caption");
+    const tabs = videoCard.querySelectorAll("[data-video-id]");
+
+    function renderFacade(vid, title, kind, duration) {
+      const isShort = kind === "short";
+      wrap.classList.toggle("is-short", isShort);
+      wrap.innerHTML = "";
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "video-facade";
+      btn.setAttribute("aria-label", "Play video: " + title);
+      const img = document.createElement("img");
+      img.src = `https://i.ytimg.com/vi/${vid}/hqdefault.jpg`;
+      img.alt = title;
+      img.loading = "lazy";
+      const play = document.createElement("span");
+      play.className = "play-btn";
+      btn.appendChild(img);
+      btn.appendChild(play);
+      btn.addEventListener("click", () => {
+        const iframe = document.createElement("iframe");
+        iframe.src = `https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0`;
+        iframe.title = title;
+        iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+        iframe.allowFullscreen = true;
+        wrap.innerHTML = "";
+        wrap.appendChild(iframe);
+      });
+      wrap.appendChild(btn);
+      if (extLink) extLink.href = isShort ? `https://www.youtube.com/shorts/${vid}` : `https://www.youtube.com/watch?v=${vid}`;
+      if (caption) caption.textContent = title + (duration ? ` · ${duration}` : "");
+    }
+
+    if (tabs.length) {
+      const first = tabs[0];
+      renderFacade(first.dataset.videoId, first.dataset.videoTitle, first.dataset.videoKind, first.dataset.videoDur);
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          tabs.forEach((t) => t.classList.toggle("active", t === tab));
+          renderFacade(tab.dataset.videoId, tab.dataset.videoTitle, tab.dataset.videoKind, tab.dataset.videoDur);
+        });
+      });
+    } else if (wrap && wrap.dataset.videoId) {
+      renderFacade(wrap.dataset.videoId, wrap.dataset.videoTitle, wrap.dataset.videoKind, wrap.dataset.videoDur);
+    }
+  }
+
   // Index search & filter
   const searchInput = document.getElementById("search-input");
   const filterBtns = document.querySelectorAll("[data-filter-coll]");
   const statusBtns = document.querySelectorAll("[data-filter-status]");
+  const videoBtns = document.querySelectorAll("[data-filter-video]");
   const resultMeta = document.getElementById("result-meta");
   const emptyState = document.getElementById("empty-state");
 
   if (searchInput) {
     let activeColl = "all";
     let activeStatus = "all";
+    let activeVideo = "all";
 
     function applyFilter() {
       const q = searchInput.value.trim().toLowerCase();
@@ -119,10 +173,12 @@
           bg.querySelectorAll(".talk-card").forEach((card) => {
             const haystack = card.getAttribute("data-search") || "";
             const st = card.getAttribute("data-status") || "";
+            const hv = card.getAttribute("data-has-video") || "0";
             const matchColl = activeColl === "all" || sc === activeColl;
             const matchStatus = activeStatus === "all" || st.includes(activeStatus);
+            const matchVideo = activeVideo === "all" || (activeVideo === "yes" && hv === "1");
             const matchQ = !q || haystack.includes(q);
-            const show = matchColl && matchStatus && matchQ;
+            const show = matchColl && matchStatus && matchVideo && matchQ;
             card.style.display = show ? "" : "none";
             if (show) {
               bgVisible++;
@@ -157,6 +213,14 @@
       btn.addEventListener("click", () => {
         activeStatus = btn.getAttribute("data-filter-status");
         statusBtns.forEach((b) => b.classList.toggle("active", b.getAttribute("data-filter-status") === activeStatus));
+        applyFilter();
+      });
+    });
+    videoBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const v = btn.getAttribute("data-filter-video");
+        activeVideo = activeVideo === v ? "all" : v;
+        videoBtns.forEach((b) => b.classList.toggle("active", b.getAttribute("data-filter-video") === activeVideo));
         applyFilter();
       });
     });
