@@ -97,6 +97,86 @@
     });
   }
 
+  // Native HTML5 Audio Player (0.5x–2.0x fine speed, skip ±15s, edition switch, toggleable YouTube)
+  const SPEED_KEY = "st_audio_speed";
+  const audioCard = document.querySelector(".audio-card");
+  if (audioCard) {
+    const audioEl = audioCard.querySelector("audio");
+    const dlLink = audioCard.querySelector(".audio-dl-link");
+    const caption = audioCard.querySelector(".audio-caption");
+    const tabs = audioCard.querySelectorAll("[data-audio-url]");
+    const slider = audioCard.querySelector(".speed-slider");
+    const readout = audioCard.querySelector(".speed-readout");
+    const presets = audioCard.querySelectorAll("[data-speed-preset]");
+
+    let speed = parseFloat(localStorage.getItem(SPEED_KEY) || "1.0");
+    function applySpeed(val) {
+      speed = Math.min(2.0, Math.max(0.5, Math.round(val * 20) / 20));
+      if (audioEl) audioEl.playbackRate = speed;
+      if (slider) slider.value = speed.toFixed(2);
+      if (readout) readout.textContent = speed.toFixed(2) + "×";
+      presets.forEach((b) => {
+        b.classList.toggle("active", Math.abs(parseFloat(b.dataset.speedPreset) - speed) < 0.01);
+      });
+      localStorage.setItem(SPEED_KEY, speed.toFixed(2));
+    }
+
+    function fmtMB(bytes) {
+      const n = parseInt(bytes || "0", 10);
+      return n > 0 ? ` (${(n / 1048576).toFixed(1)} MB)` : "";
+    }
+
+    function loadTrack(url, title, dur, sizeBytes, autoplay) {
+      if (!audioEl) return;
+      audioEl.src = url;
+      audioEl.playbackRate = speed;
+      if (dlLink) {
+        dlLink.href = url;
+        dlLink.textContent = "↓ Download MP3" + fmtMB(sizeBytes);
+      }
+      if (caption) caption.textContent = title + (dur ? ` · ${dur}` : "");
+      if (autoplay) audioEl.play().catch(() => {});
+    }
+
+    if (tabs.length) {
+      const t0 = tabs[0];
+      loadTrack(t0.dataset.audioUrl, t0.dataset.audioTitle, t0.dataset.audioDur, t0.dataset.audioSize, false);
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          tabs.forEach((t) => t.classList.toggle("active", t === tab));
+          loadTrack(tab.dataset.audioUrl, tab.dataset.audioTitle, tab.dataset.audioDur, tab.dataset.audioSize, !audioEl.paused);
+        });
+      });
+    } else if (audioEl && audioEl.dataset.audioUrl) {
+      loadTrack(audioEl.dataset.audioUrl, audioEl.dataset.audioTitle, audioEl.dataset.audioDur, audioEl.dataset.audioSize, false);
+    }
+
+    applySpeed(speed);
+    if (slider) slider.addEventListener("input", () => applySpeed(parseFloat(slider.value)));
+    presets.forEach((b) => b.addEventListener("click", () => applySpeed(parseFloat(b.dataset.speedPreset))));
+    audioCard.querySelectorAll("[data-skip]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (!audioEl) return;
+        const delta = parseFloat(btn.dataset.skip);
+        audioEl.currentTime = Math.max(0, Math.min(audioEl.duration || Infinity, audioEl.currentTime + delta));
+      });
+    });
+
+    // Pause audio automatically if user switches to YouTube video toggle
+    const ytToggle = document.querySelector("[data-toggle-video]");
+    const vCard = document.querySelector(".video-card");
+    if (ytToggle && vCard) {
+      ytToggle.addEventListener("click", () => {
+        const willShow = vCard.hidden;
+        vCard.hidden = !willShow;
+        ytToggle.classList.toggle("active", willShow);
+        ytToggle.textContent = willShow ? "Hide YouTube Video" : "▶ Show YouTube Video";
+        if (willShow && audioEl && !audioEl.paused) audioEl.pause();
+        if (willShow) vCard.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      });
+    }
+  }
+
   // YouTube lazy-load player & multi-video switcher
   const videoCard = document.querySelector(".video-card");
   if (videoCard) {

@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TR_DIR = ROOT / "translations"
 ASSETS_SRC = ROOT / "site_assets"
 VIDEO_LINKS_PATH = ROOT / "data" / "video_links.json"
+AUDIO_LINKS_PATH = ROOT / "data" / "audio_links.json"
 OUT = ROOT / "_site"
 REPO_BLOB_BASE = "https://github.com/dg-code-source/spiritual-translations/blob/main"
 SITE_TITLE = "Spiritual Translations"
@@ -313,7 +314,11 @@ def build():
     video_links = {}
     if VIDEO_LINKS_PATH.exists():
         video_links = json.loads(VIDEO_LINKS_PATH.read_text(encoding="utf-8"))
+    audio_links = {}
+    if AUDIO_LINKS_PATH.exists():
+        audio_links = json.loads(AUDIO_LINKS_PATH.read_text(encoding="utf-8"))
     linked_talks_count = 0
+    audio_talks_count = 0
 
     for coll_dir in sorted(p for p in TR_DIR.iterdir() if p.is_dir()):
         coll_slug = slugify(coll_dir.name)
@@ -376,8 +381,11 @@ def build():
             read_min = max(1, round(max(v["words"] for v in langs.values()) / 190))
 
             vids = video_links.get(talk_slug, [])
+            auds = audio_links.get(talk_slug, [])
             if vids:
                 linked_talks_count += 1
+            if auds:
+                audio_talks_count += 1
             talk = {
                 "id": talk_slug,
                 "url": f"t/{talk_slug}/index.html",
@@ -395,6 +403,7 @@ def build():
                 "badge_cls": badge_cls,
                 "badge_lbl": badge_lbl,
                 "videos": vids,
+                "audios": auds,
                 "_langs": langs,
             }
             talks_in_coll.append(talk)
@@ -469,6 +478,66 @@ def build():
         elif talk["badge_lbl"] in ("Summary", "Condensed"):
             warning_note = f'<div class="toc-box" style="background:var(--badge-info-bg);color:var(--badge-info-fg);"><strong>{talk["badge_lbl"]} edition:</strong> This Hindi file is a {talk["badge_lbl"].lower()} rendering rather than a verbatim line-by-line translation.</div>'
 
+        audio_html = ""
+        has_audio = bool(talk["audios"])
+        if has_audio:
+            a0 = talk["audios"][0]
+            a0_mb = f" ({a0['size']/1048576:.1f} MB)" if a0.get("size") else ""
+            atabs = ""
+            if len(talk["audios"]) > 1:
+                abtns = []
+                for ai, aa in enumerate(talk["audios"]):
+                    act = " active" if ai == 0 else ""
+                    lbl = aa.get("label") or f"Audio {ai+1}"
+                    abtns.append(
+                        f'<button type="button" class="btn{act}" '
+                        f'data-audio-url="{html.escape(aa["url"], quote=True)}" '
+                        f'data-audio-title="{html.escape(aa.get("title",""), quote=True)}" '
+                        f'data-audio-dur="{html.escape(aa.get("duration",""), quote=True)}" '
+                        f'data-audio-size="{aa.get("size",0)}">{html.escape(lbl)}</button>'
+                    )
+                atabs = f'<div class="video-tabs">{"".join(abtns)}</div>'
+            yt_toggle_btn = '<button type="button" class="btn" data-toggle-video>▶ Show YouTube Video</button>' if talk["videos"] else ""
+            audio_html = (
+                f'<section class="audio-card">'
+                f'<div class="audio-card-head">'
+                f'<span class="audio-card-title">🎧 Listen to Audio (64 kbps MP3)</span>'
+                f'<div class="audio-actions">'
+                f'{yt_toggle_btn}'
+                f'<a class="btn audio-dl-link" href="{html.escape(a0["url"], quote=True)}" download>↓ Download MP3{a0_mb}</a>'
+                f'</div>'
+                f'</div>'
+                f'{atabs}'
+                f'<audio class="audio-el" controls preload="none" '
+                f'data-audio-url="{html.escape(a0["url"], quote=True)}" '
+                f'data-audio-title="{html.escape(a0.get("title",""), quote=True)}" '
+                f'data-audio-dur="{html.escape(a0.get("duration",""), quote=True)}" '
+                f'data-audio-size="{a0.get("size",0)}"></audio>'
+                f'<div class="audio-controls-row">'
+                f'<div class="skip-group">'
+                f'<button type="button" class="btn" data-skip="-30">−30s</button>'
+                f'<button type="button" class="btn" data-skip="-15">−15s</button>'
+                f'<button type="button" class="btn" data-skip="15">+15s</button>'
+                f'<button type="button" class="btn" data-skip="30">+30s</button>'
+                f'</div>'
+                f'<div class="speed-group">'
+                f'<span>Speed:</span>'
+                f'<input class="speed-slider" type="range" min="0.5" max="2.0" step="0.05" value="1.0" aria-label="Playback speed">'
+                f'<span class="speed-readout">1.00×</span>'
+                f'<div class="speed-presets">'
+                f'<button type="button" class="btn" data-speed-preset="0.75">0.75×</button>'
+                f'<button type="button" class="btn active" data-speed-preset="1.0">1×</button>'
+                f'<button type="button" class="btn" data-speed-preset="1.25">1.25×</button>'
+                f'<button type="button" class="btn" data-speed-preset="1.5">1.5×</button>'
+                f'<button type="button" class="btn" data-speed-preset="1.75">1.75×</button>'
+                f'<button type="button" class="btn" data-speed-preset="2.0">2×</button>'
+                f'</div>'
+                f'</div>'
+                f'</div>'
+                f'<p class="audio-caption">{html.escape(a0.get("title",""))}{(" · " + html.escape(a0["duration"])) if a0.get("duration") else ""}</p>'
+                f'</section>'
+            )
+
         video_html = ""
         if talk["videos"]:
             v0 = talk["videos"][0]
@@ -487,8 +556,9 @@ def build():
                     )
                 vtabs = f'<div class="video-tabs">{"".join(btns)}</div>'
             video_label = "Watch & Listen on YouTube" if v0.get("kind") != "short" else "Watch Short on YouTube"
+            hidden_attr = " hidden" if has_audio else ""
             video_html = (
-                f'<section class="video-card">'
+                f'<section class="video-card"{hidden_attr}>'
                 f'<div class="video-card-head">'
                 f'<span class="video-card-title">▶ {video_label}</span>'
                 f'<a class="btn video-ext-link" href="{html.escape(v0_url, quote=True)}" target="_blank" rel="noopener">Open on YouTube ↗</a>'
@@ -517,6 +587,7 @@ def build():
             f'</div>'
             f'</div>'
             f'{warning_note}'
+            f'{audio_html}'
             f'{video_html}'
             f'<div class="lang-bar">{"".join(lang_btns)}</div>'
             f'{toc_html}'
@@ -550,7 +621,10 @@ def build():
                 lbadges = "".join(f'<span class="badge badge-lang">{LANG_LABELS.get(k, k)}</span>' for k in t["lang_keys"])
                 hi_line = f'<div class="talk-hi-title">{html.escape(t["hindi_title"])}</div>' if t["hindi_title"] else ""
                 vbadge = ""
+                abadge = ""
                 has_v = "1" if t["videos"] else "0"
+                if t["audios"]:
+                    abadge = '<span class="badge badge-audio">🎧 Audio</span>'
                 if t["videos"]:
                     vk = "Short" if all(v.get("kind") == "short" for v in t["videos"]) else ("Videos" if len(t["videos"]) > 1 else "Video")
                     vbadge = f'<span class="badge badge-video">▶ {vk}</span>'
@@ -560,7 +634,7 @@ def build():
                     f'{hi_line}'
                     f'<div class="talk-meta">'
                     f'<span class="badge {t["badge_cls"]}">{t["badge_lbl"]}</span>'
-                    f'{vbadge}'
+                    f'{abadge}{vbadge}'
                     f'{lbadges}'
                     f'<span>~{t["read_min"]} min</span>'
                     f'</div>'
