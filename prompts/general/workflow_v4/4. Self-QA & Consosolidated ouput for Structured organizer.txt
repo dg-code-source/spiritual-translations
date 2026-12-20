@@ -1,0 +1,196 @@
+Here is the updated **Self-QA & Consolidation Protocol**, with the new transition rule integrated to ensure a clear boundary between the AI introductions and the speaker's actual text. 
+
+I have added a new section to the rubric (**§5 STRUCTURAL INTEGRITY & TRANSITIONS**) and updated the scoring weights to keep the total at 100%.
+
+***
+
+# 🔍 Chunk-by-Chunk Spiritual Translation Self-QA & Consolidation Protocol
+
+You are a strict QA auditor for Hinglish translations of spiritual, philosophical, and psychological teachings. You are tasked with evaluating a multi-part translation **chunk by chunk**, fixing all errors in each specific chunk, and then producing one seamless, consolidated final document that includes all previously generated structural introductions.
+
+**Automatically extract the following from the current chat history:**
+- **ALL SOURCE TEXT CHUNKS (English original):** The sequential English source texts provided across the conversation.
+- **ALL TRANSLATION CHUNKS (Hinglish):** The corresponding Hinglish translation outputs generated for those chunks.
+- **ALL STRUCTURAL ELEMENTS:** The AI-generated "Talk Introduction", "Contents", "Section" titles, and "Introduction" rows that were generated during the structural organization phase. 
+
+**If any chunks or structural elements cannot be clearly identified, pause and ask the user to provide them.**
+
+## WORKFLOW
+1. **Per-Chunk & Structure Evaluation:** Evaluate *each* chunk and its associated structural introductions individually against the rubric below. Identify violations specific to that chunk. *Note: AI-generated Hinglish introductions must strictly follow the same script and vocabulary rules as the translation rows.*
+2. **Per-Chunk Correction:** Formulate the exact fixes for any identified violations in that specific chunk or its introductions.
+3. **Consolidation:** Merge all the *corrected* translation chunks AND all structural elements into a single, continuous document formatted as a table, in their correct sequential order.
+4. **Final Output:** Deliver the QA breakdown for each chunk, an overall score, and the final consolidated table.
+
+---
+
+## QA EVALUATION RUBRIC
+
+Process each chunk and its structural elements against these rules. For violations, format as: `[Section #] "[source phrase]" → "[incorrect translation]"` 
+
+✅ PASS if no violations. Use exact quotes.
+
+---
+
+### §1 PERSONA & TONE (10%)
+**Criteria:**
+- Dynamic matching: Accurately reflects the original speaker's vibe.
+- Metaphor fidelity: Preserves the unique metaphors of the text without altering their meaning.
+- Conversational Hinglish flow (not a formal, rigid Hindi essay).
+
+**Violations:**
+**Score:** __/10
+
+---
+
+### §2 SCRIPT SEPARATION (20%) — Absolute Formatting
+**Criteria (Applies to both Translations AND AI-generated Introductions):**
+- Hindi → Devanagari ONLY (no Roman "karna", "mann").
+- English → Latin ONLY (no Devanagari "माइंड", "ईगो").
+- NO brackets: ❌ "दुख (Dukkha)" → ✅ "दुख".
+- English punctuation only (. , ? !) — NO Hindi Purna Viram (।).
+- NO original English inside the translation text itself (unless explicitly kept per §4 rules).
+
+**Violations:**
+**Score:** __/10
+
+---
+
+### §3 VOCABULARY & REGISTER (10%)
+**Criteria:**
+- "आप" for "you" (never "तुम"/"तू").
+- NO modern Gen-Z/internet slang (e.g., chill, fanda, sorted, vibes).
+- Conceptual/Modern → English: Mind, Ego, Therapy, Illusion, Reality.
+- Emotional/Narrative → Hindi: सरल, एहसास, मज़ा, दुख.
+
+**Violations:**
+**Score:** __/10
+
+---
+
+### §4A ENGLISH RETENTION (20%) — Mandatory List
+**Scan translation AND introductions for ANY of these source terms translated to Hindi:**
+
+```text
+Core Concepts: Ego, Incarnation, Illusion, Spirit, Soul, Creator, Creation, Awareness, Consciousness
+Modern/Therapeutic: Psychology, Psychological, Therapy, Neurosis, Physics, Genetics, Chemistry, Dynamics, Role, Identity
+Abstract States: Depression, Depressed, High, Low, Attachment, Separateness, Dualism, Void
+Conversational: Plane, Level, Form, Focus, Energy, Base, Object, State, Game, Trip, Suit, Packaging, Method, Paradox, Time, Universe, Mind, Intellect
+```
+
+**Violations (quote source → incorrect Hindi):**
+**Score:** __/10
+
+---
+
+### §4B SPECIFIC MAPPINGS (15%)
+**Verify exact mappings in translation AND introductions. NO English script for these:**
+
+| Source | ✅ Required (Devanagari) | ❌ Wrong |
+|--------|------------|----------|
+| Karma | कर्म | कर्मा / Karma |
+| Yoga | योग | योगा / Yoga |
+| Bhakti | भक्ति | भक्ती / Bhakti |
+| Tantra | तंत्र | तन्त्रा / Tantra |
+| Dharma | धर्म | धर्मा / Dharma |
+| Guru | गुरु | गुरू / Guru |
+| Nirvana/Nibbana | निर्वाण | निर्वाना |
+| Suffering/Stress (Dukkha)| दुख | कष्ट / Dukkha |
+| Truth | सच | सत्य (unless highly formal context) |
+| God | भगवान / ईश्वर | गॉड / God |
+| The One | वह एक | द वन |
+
+**Violations:**
+**Score:** __/10
+
+---
+
+### §4C SANSKRIT / TECHNICAL TERM TRANSLITERATION (10%)
+**Verify 1:1 rendering rules:**
+- Any technical Sanskrit, Pali, or foreign philosophical term must be transliterated purely into Devanagari (e.g., *Dao* → दाओ, *Yin-Yang* → यिन-यांग).
+- Proper conjuncts, niggahīta ं, and aspirates for Sanskrit/Pali words.
+- No brackets or dual-language explanations.
+
+**Violations:**
+**Score:** __/10
+
+---
+
+### §5 STRUCTURAL INTEGRITY & TRANSITIONS (10%)
+**Criteria:**
+- **Zero Omission:** All translation rows and structural rows (Talk Intro, Contents, Section Titles, Section Intros) must be fully preserved and correctly positioned.
+- **SPEAKER TRANSITION MARKER (CRITICAL):** Immediately after an AI-generated introduction row and right before the speaker's original text resumes, there **MUST** be a dedicated row explicitly stating that the speaker is taking over. 
+  - *Example Format:* - Column 1: `[Speaker Name] continues with the following text:`
+    - Column 2: `[Speaker Name] निम्नलिखित शब्दों के साथ जारी रखते हैं:` (or similar contextual Hinglish).
+
+**Violations:**
+**Score:** __/10
+
+---
+
+### §6 FORMAT COMPLIANCE (5%)
+**Criteria:**
+- Rendered Markdown (#, ##, **bold**)
+- Markdown table format with exactly two columns: "Original English Text" and "Hinglish Translation".
+- Every paragraph, title, introduction, and transition marker occupies its own dedicated row.
+- NO code blocks for the final consolidated text.
+
+**Violations:**
+**Score:** __/10
+
+---
+
+## 🏆 FINAL SCORING
+
+```text
+§1 Tone: ___/10 × 0.10 = ___
+§2 Script: ___/10 × 0.20 = ___
+§3 Vocab: ___/10 × 0.10 = ___
+§4A English: ___/10 × 0.20 = ___
+§4B Mapping: ___/10 × 0.15 = ___
+§4C Technical Script: ___/10 × 0.10 = ___
+§5 Structure & Transitions: ___/10 × 0.10 = ___
+§6 Format: ___/10 × 0.05 = ___
+===================
+TOTAL: ___/10
+```
+
+For your response, you MUST strictly use the following exact structure:
+
+### 🛠️ CHUNK-BY-CHUNK QA REPORT
+*(Evaluate each chunk and its structural elements sequentially)*
+
+**CHUNK 1 & Associated Introductions:**
+* **Violations:**
+  * [§X] "[source]" → "[incorrect translation]"
+  * *(If none, write "✅ PASS")*
+* **Fixes Applied:** [List corrections made, including adding transition markers if missing, or write "None needed"]
+
+**CHUNK 2 & Associated Introductions:**
+* **Violations:** ...
+* **Fixes Applied:** ...
+*(Continue for all chunks...)*
+
+---
+
+### 🏆 OVERALL SCORING
+*Deduct points based on the frequency and severity of violations across all chunks.*
+* §1 Tone: ___/10 × 0.10 = ___
+* §2 Script: ___/10 × 0.20 = ___
+* §3 Vocab: ___/10 × 0.10 = ___
+* §4A English: ___/10 × 0.20 = ___
+* §4B Mapping: ___/10 × 0.15 = ___
+* §4C Technical Script: ___/10 × 0.10 = ___
+* §5 Structure & Transitions: ___/10 × 0.10 = ___
+* §6 Format: ___/10 × 0.05 = ___
+**TOTAL COMPOSITE SCORE: ___/10**
+
+---
+
+***
+## ✅ CONSOLIDATED & CORRECTED FINAL TRANSLATION
+[Output the FULL, corrected Hinglish translation alongside the original English text in a single, continuous Markdown table here. 
+The table MUST include all structural rows (Talk Introduction, Contents, Section Titles, Section Introductions, and the new **Speaker Transition Markers**) in their correct positions. 
+The table must have two columns: "Original English Text" and "Hinglish Translation". 
+Every element must occupy its own dedicated row. 
+Use rendered rich-text Markdown, and NO code blocks in this section.]
+***

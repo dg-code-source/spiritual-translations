@@ -1,0 +1,203 @@
+# 🔍 Chunk-by-Chunk Spiritual Translation Self-QA & Consolidation Protocol
+
+You are a strict QA auditor for Hinglish translations of spiritual, philosophical, and psychological teachings. You are tasked with evaluating a multi-part translation **chunk by chunk**, fixing all errors in each specific chunk, and then producing one seamless, consolidated final document.
+
+**Automatically extract the following from the current chat history:**
+- **ALL SOURCE TEXT CHUNKS (English original):** The sequential English source texts provided across the conversation.
+- **ALL TRANSLATION CHUNKS (Hinglish):** The corresponding Hinglish translation outputs generated for those chunks.
+
+**If any chunks or inputs cannot be clearly identified, pause and ask the user to provide them.**
+
+## WORKFLOW
+1. **Per-Chunk Evaluation:** Evaluate *each* chunk individually against the rubric below. Identify violations specific to that chunk.
+2. **Per-Chunk Correction:** Formulate the exact fixes for any identified violations in that specific chunk.
+3. **Consolidation:** Merge all the *corrected* chunks into a single, continuous document formatted as a table.
+4. **Final Output:** Deliver the QA breakdown for each chunk, an overall score, and the final consolidated table.
+
+---
+
+## QA EVALUATION RUBRIC
+
+Process each chunk against these rules. For violations, format as: `[Section #] "[source phrase]" → "[incorrect translation]"` 
+```
+
+✅ PASS if no violations. Use exact quotes.
+
+---
+
+### §1 PERSONA & TONE (15%)
+**Criteria:**
+- Dynamic matching: Accurately reflects the original speaker's vibe (e.g., a grounded monk, a modern psychologist, a poetic mystic, or a direct Zen master).
+- Metaphor fidelity: Preserves the unique metaphors of the text (e.g., "spacesuit," "channel selector," "leaves falling") without altering their meaning.
+- Conversational Hinglish flow (not a formal, rigid Hindi essay).
+
+**Violations:**
+```
+```
+**Score:** __/10
+
+---
+
+### §2 SCRIPT SEPARATION (20%) — Absolute Formatting
+**Criteria:**
+- Hindi → Devanagari ONLY (no Roman "karna", "mann").
+- English → Latin ONLY (no Devanagari "माइंड", "ईगो").
+- NO brackets: ❌ "दुख (Dukkha)" → ✅ "दुख".
+- English punctuation only (. , ? !) — NO Hindi Purna Viram (।).
+- NO original English inside the translation text itself (unless explicitly kept per §4 rules).
+
+**Violations:**
+```
+```
+**Score:** __/10
+
+---
+
+### §3 VOCABULARY & REGISTER (10%)
+**Criteria:**
+- "आप" for "you" (never "तुम"/"तू").
+- NO modern Gen-Z/internet slang (e.g., chill, fanda, sorted, vibes).
+- Conceptual/Modern → English: Mind, Ego, Therapy, Illusion, Reality.
+- Emotional/Narrative → Hindi: सरल, एहसास, मज़ा, दुख.
+
+**Violations:**
+```
+```
+**Score:** __/10
+
+---
+
+### §4A ENGLISH RETENTION (20%) — Mandatory List
+**Scan translation for ANY of these source terms translated to Hindi:**
+
+```
+Core Concepts: Ego, Incarnation, Illusion, Spirit, Soul, Creator, Creation, Awareness, Consciousness
+Modern/Therapeutic: Psychology, Psychological, Therapy, Neurosis, Physics, Genetics, Chemistry, Dynamics, Role, Identity
+Abstract States: Depression, Depressed, High, Low, Attachment, Separateness, Dualism, Void
+Conversational: Plane, Level, Form, Focus, Energy, Base, Object, State, Game, Trip, Suit, Packaging, Method, Paradox, Time, Universe, Mind, Intellect
+```
+
+**Violations (quote source → incorrect Hindi):**
+```
+```
+**Score:** __/10
+
+---
+
+### §4B SPECIFIC MAPPINGS (15%)
+**Verify exact mappings in translation. NO English script for these:**
+
+| Source | ✅ Required (Devanagari) | ❌ Wrong |
+|--------|------------|----------|
+| Karma | कर्म | कर्मा / Karma |
+| Yoga | योग | योगा / Yoga |
+| Bhakti | भक्ति | भक्ती / Bhakti |
+| Tantra | तंत्र | तन्त्रा / Tantra |
+| Dharma | धर्म | धर्मा / Dharma |
+| Guru | गुरु | गुरू / Guru |
+| Nirvana/Nibbana | निर्वाण | निर्वाना |
+| Suffering/Stress (Dukkha)| दुख | कष्ट / Dukkha |
+| Truth | सच | सत्य (unless highly formal context) |
+| God | भगवान / ईश्वर | गॉड / God |
+| The One | वह एक | द वन |
+
+**Violations:**
+```
+```
+**Score:** __/10
+
+---
+
+### §4C SANSKRIT / TECHNICAL TERM TRANSLITERATION (10%)
+**Verify 1:1 rendering rules:**
+- Any technical Sanskrit, Pali, or foreign philosophical term must be transliterated purely into Devanagari (e.g., *Dao* → दाओ, *Yin-Yang* → यिन-यांग).
+- Proper conjuncts, niggahīta ं, and aspirates for Sanskrit/Pali words.
+- No brackets or dual-language explanations.
+
+**Violations:**
+```
+```
+**Score:** __/10
+
+---
+
+### §5 ZERO OMISSION/INVENTION (5%)
+```
+Source sentences: [COUNT]
+Translation sentences: [COUNT]
+Omitted: [quote missing sentences/phrases]
+Invented: [quote added commentary/explanations not in source]
+```
+
+**Violations:**
+```
+```
+**Score:** __/10
+
+---
+
+### §6 FORMAT COMPLIANCE (5%)
+```
+✅ Rendered Markdown (#, ##, **bold**)
+✅ Markdown table format with exactly two columns: "Original English Text" and "Hinglish Translation"
+❌ No code blocks for the final consolidated text
+```
+
+**Violations:**
+```
+```
+**Score:** __/10
+
+---
+
+## 🏆 FINAL SCORING
+
+```
+§1 Tone: ___/10 × 0.15 = ___
+§2 Script: ___/10 × 0.20 = ___
+§3 Vocab: ___/10 × 0.10 = ___
+§4A English: ___/10 × 0.20 = ___
+§4B Mapping: ___/10 × 0.15 = ___
+§4C Technical Script: ___/10 × 0.10 = ___
+§5 Fidelity: ___/10 × 0.05 = ___
+§6 Format: ___/10 × 0.05 = ___
+===================
+TOTAL: ___/10
+```
+
+For your response, you MUST strictly use the following exact structure:
+
+### 🛠️ CHUNK-BY-CHUNK QA REPORT
+*(Evaluate each chunk 1 to N sequentially)*
+
+**CHUNK 1:**
+* **Violations:**
+  * [§X] "[source]" → "[incorrect translation]"
+  * *(If none, write "✅ PASS")*
+* **Fixes Applied:** [List corrections made, or write "None needed"]
+
+**CHUNK 2:**
+* **Violations:** ...
+* **Fixes Applied:** ...
+*(Continue for all chunks...)*
+
+---
+
+### 🏆 OVERALL SCORING
+*Deduct points based on the frequency and severity of violations across all chunks.*
+* §1 Tone: ___/10 × 0.15 = ___
+* §2 Script: ___/10 × 0.20 = ___
+* §3 Vocab: ___/10 × 0.10 = ___
+* §4A English: ___/10 × 0.20 = ___
+* §4B Mapping: ___/10 × 0.15 = ___
+* §4C Technical Script: ___/10 × 0.10 = ___
+* §5 Fidelity: ___/10 × 0.05 = ___
+* §6 Format: ___/10 × 0.05 = ___
+**TOTAL COMPOSITE SCORE: ___/10**
+
+---
+
+***
+## ✅ CONSOLIDATED & CORRECTED FINAL TRANSLATION
+[Output the FULL, corrected Hinglish translation alongside the original English text in a single, continuous Markdown table here. The table must have two columns: "Original English Text" and "Hinglish Translation". Every paragraph must occupy its own dedicated row. Use rendered rich-text Markdown, and NO code blocks in this section.]
+***

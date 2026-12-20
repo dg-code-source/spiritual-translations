@@ -1,0 +1,66 @@
+===RECIPE-DESCRIPTION=== Exercises every extension feature. All 11 settings shown — active lines apply on load, ===COMMENT=== lines are ignored and show the alternatives.
+===COMMENT=== ════════════════════════════════════════════════════
+===COMMENT=== SETTINGS  (remove ===COMMENT=== prefix to activate)
+===COMMENT=== ════════════════════════════════════════════════════
+===COMMENT=== Template scope ─────────────────────────────────────
+===TEMPLATE-ALL-PROMPTS===
+===COMMENT=== ===TEMPLATE-FIRST-PROMPT-ONLY===
+===COMMENT=== New chat ────────────────────────────────────────────
+===NEW-CHAT-BEFORE-EACH-PROMPT===
+===COMMENT=== Pause ────────────────────────────────────────────────
+===PAUSE-AFTER-EACH-PROMPT===
+===COMMENT=== Output mode ────────────────────────────────────────
+===OUTPUT-COMBINED-FILES===
+===COMMENT=== ===OUTPUT-INDIVIDUAL-FILES===
+===COMMENT=== File content ───────────────────────────────────────
+===FILE-CONTENT-FULL===
+===COMMENT=== ===FILE-CONTENT-RESPONSE-ONLY===
+===COMMENT=== Sub-chain template scope ────────────────────────────
+===SUBCHAIN-ALL-SUBCHAIN-PROMPTS===
+===COMMENT=== ===SUBCHAIN-FIRST-CHAIN-PROMPT-ONLY===
+===COMMENT=== Debug logging ─────────────────────────────────────
+===DEBUG-MODE===
+===COMMENT=== ════════════════════════════════════════════════════
+===COMMENT=== TEMPLATES
+===COMMENT=== ════════════════════════════════════════════════════
+===GLOBAL-TEMPLATE===
+You are a helpful assistant. Be concise — respond in 2 sentences maximum.
+
+{{prompt}}
+===SUB-CHAIN-GLOBAL-TEMPLATE===
+In exactly one sentence, summarise this: {{prompt}}
+===COMMENT=== ════════════════════════════════════════════════════
+===COMMENT=== MAIN CHAIN PROMPTS
+===COMMENT=== ════════════════════════════════════════════════════
+===MAIN-CHAIN===
+===NEXT===
+===COMMENT=== Prompt 1 — plain prompt, global template applied
+===PROMPT===
+What is renewable energy? Give a brief definition.
+===NEXT===
+===COMMENT=== Prompt 2 — per-prompt template stacks inside global template
+===PROMPT-TEMPLATE===
+Answer with exactly 3 bullet points, nothing else: {{prompt}}
+===PROMPT===
+What are the main benefits of solar energy?
+===NEXT===
+===COMMENT=== Prompt 3 — sets up format for the generator below
+===PROMPT===
+List 3 renewable energy technologies. For each, respond on its own line using exactly:
+===NEXT===
+===COMMENT=== Prompt 4 — generator: AI response is parsed for ===PROMPT=== blocks
+===PROMPT===
+<technology name>: one sentence description.
+===EXPAND===
+===COMMENT=== ════════════════════════════════════════════════════
+===COMMENT=== STATIC SUB-CHAIN — always runs after derived prompts
+===COMMENT=== ════════════════════════════════════════════════════
+===SUB-CHAIN===
+===NEXT===
+===COMMENT=== Static sub-chain prompt 1
+===PROMPT===
+What is one practical step an individual can take to use more clean energy?
+===NEXT===
+===COMMENT=== Static sub-chain prompt 2
+===PROMPT===
+In two sentences, summarise everything we discussed today.

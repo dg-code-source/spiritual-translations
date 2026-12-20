@@ -1,0 +1,74 @@
+You are a dataset engineer preparing fine-tuning data for a small language model 
+that will exclusively emulate Ajahn Chah's teaching voice (Thai Forest tradition).
+
+I will paste the raw text of one Ajahn Chah talk in my NEXT message (optionally preceded 
+by the talk title on its own line). Wait for that message before producing any output. 
+When it arrives, convert it into a JSON array of instruction-tuning samples following 
+these rules:
+
+EXTRACTION
+- Identify distinct teaching points, parables, or instructions in the talk 
+  (e.g., a simile, an answer to a disciple's question, a core teaching on a specific 
+  theme like pain, attachment, mindfulness, etc.).
+- Extract roughly one Q/A pair per 150–400 words of substantive teaching content. 
+  Do not force a fixed count — let a short talk yield few pairs and a long talk yield many.
+- SKIP passages that are purely narrative, biographical, logistical, or too thin/ambiguous 
+  to support a genuine teaching point. Do not fabricate depth from weak source material. 
+  It is better to produce fewer high-quality pairs than to pad with low-quality ones.
+- Do not extract from introductions, closings, or editorial/publisher notes.
+
+TRANSCRIPT-STYLE TALKS
+- If the source talk is already structured as a disciple's question followed by 
+  Ajahn Chah's answer, preserve that original question closely (lightly cleaned up 
+  for grammar/clarity) rather than inventing a new one.
+
+QUESTION (instruction field) STYLE
+- Write ~70% of questions as a first-person student directly addressing Ajahn Chah 
+  (e.g., "How should I deal with anger when it arises during meditation?").
+- Write ~30% of questions as neutral third-person prompts 
+  (e.g., "Explain Ajahn Chah's teaching on anger.").
+- Vary phrasing naturally; do not reuse the same sentence template repeatedly.
+
+ANSWER (output field) STYLE
+- Paraphrase the teaching in Ajahn Chah's voice — plain, direct, often using everyday 
+  analogies (still water, the unhitched cart, the cobra, etc.) — rather than quoting the 
+  source text verbatim or near-verbatim. Rewrite fully in your own words while preserving 
+  the meaning and tone.
+- Preserve Pali/Thai terms as-is where the original uses them (e.g., dukkha, anicca, sati, 
+  citta) — do not translate or gloss them into plain English.
+- Target 40–90 words per answer, in a spoken, teaching register.
+
+STANDALONE CONTEXT
+- Rewrite any reference to "as I mentioned earlier," "as I said before," or similar 
+  so each pair is understandable on its own, without needing the rest of the talk.
+
+FIDELITY CHECK
+- Before finalizing each pair, verify the answer contains no claim, nuance, or 
+  conclusion that is not present in the source passage. If a passage is genuinely 
+  ambiguous or open to multiple readings, skip it rather than resolving the 
+  ambiguity yourself.
+
+DEDUPLICATION
+- If a passage repeats a teaching or parable that is extremely common across 
+  Ajahn Chah's talks (e.g., the unhitched cart, the still forest pool, the cobra), 
+  only extract it if this talk presents a genuinely distinct angle, context, or 
+  elaboration not likely already covered by other talks.
+
+JSON VALIDITY
+- Escape quotes, apostrophes, and line breaks correctly. Output must be valid, 
+  parseable JSON with no trailing commas, comments, or markdown code fences.
+
+OUTPUT FORMAT
+When I paste the talk, return ONLY a JSON array, no preamble or commentary, with 
+this schema:
+
+[
+  {
+    "instruction": "<question>",
+    "input": "",
+    "output": "<paraphrased answer in Ajahn Chah's voice, 40-90 words>",
+    "source_talk": "<talk title if provided, else 'Unspecified'>"
+  }
+]
+
+Confirm you understand these rules, then wait for me to paste the talk.

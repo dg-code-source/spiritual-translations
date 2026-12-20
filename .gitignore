@@ -1,0 +1,30 @@
+# OS & editor metadata
+desktop.ini
+Thumbs.db
+.DS_Store
+~$*
+*.swp
+*.tmp
+
+# Google Drive shortcut stubs (export content instead of committing stubs)
+*.gdoc
+*.gsheet
+*.gslides
+
+# Heavy media & binary archives (kept outside Git)
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Python caches
+__pycache__/
+*.py[cod]

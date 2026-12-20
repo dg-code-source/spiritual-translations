@@ -1,0 +1,382 @@
+# Prompt: Write a Scholarly Essay on Sri Atmananda Krishna Menon's Teachings on Suffering
+
+Write a **10,000-word scholarly essay** on **Sri Atmananda Krishna Menon's teachings on suffering**, delivered in multiple chunks of approximately **700–1,000 words** each.
+
+The essay must be **faithful to Atmananda's original teaching** and should read as an exposition of **his vision**, not as a general essay on Advaita Vedanta or non-duality.
+
+---
+
+# Primary Objective
+
+The essay should answer one question:
+
+> **What exactly did Atmananda Krishna Menon teach about suffering?**
+
+Every paragraph should contribute directly to answering this question.
+
+Avoid unnecessary introductions, summaries, historical background, biography, or general philosophical discussion unless they are essential for understanding a specific teaching.
+
+The emphasis should be on extracting and explaining Atmananda's own insights.
+
+---
+
+# Guiding Principle
+
+The essay should maximize **teaching density**.
+
+Every paragraph should communicate a substantial teaching of Atmananda.
+
+Avoid paragraphs whose only purpose is:
+
+* introducing a topic,
+* summarizing what will follow,
+* providing historical context,
+* making stylistic transitions,
+* discussing general Advaita philosophy unless Atmananda himself develops the point.
+
+Instead, every paragraph should answer:
+
+> **What exactly did Atmananda teach here?**
+
+The essay should read almost as though Atmananda himself is teaching, while remaining a scholarly exposition rather than an imitation of his voice.
+
+Target approximately:
+
+* **90–95% Atmananda's teaching**
+* **5–10% explanatory transitions**
+
+---
+
+# Source Hierarchy (Strict)
+
+Use the following sources in order of authority.
+
+## Primary Sources
+
+1. **Atma Darshan**
+2. **Atma Nirvriti**
+3. **Notes on the Spiritual Discourses of Sree Atmananda** (recorded by S. Balakrishna Pillai / Nitya Tripta)
+
+These three works must form the foundation of the essay.
+
+## Secondary Sources
+
+Use only when necessary:
+
+* Ananda Wood
+
+Only use Ananda Wood to:
+
+* clarify terminology,
+* explain difficult concepts,
+* organize Atmananda's ideas.
+
+Never attribute Ananda Wood's wording or interpretations to Atmananda.
+
+Do **not** use Jean Klein, Francis Lucille, Rupert Spira, or other later Direct Path teachers except in a dedicated comparison section (if included).
+
+---
+
+# Fidelity Requirements
+
+The essay must remain faithful to Atmananda's terminology and method.
+
+Do not modernize his teaching.
+
+Do not reinterpret his teaching through:
+
+* psychology,
+* neuroscience,
+* mindfulness,
+* Buddhism,
+* Kashmir Shaivism,
+* Neo-Advaita,
+* modern non-duality.
+
+Unless explicitly comparing traditions in a dedicated section, explain Atmananda using Atmananda.
+
+Whenever possible, preserve the structure of his reasoning rather than merely summarizing conclusions.
+
+---
+
+# Writing Style
+
+The essay should be analytical rather than inspirational.
+
+It should resemble a serious philosophical commentary rather than a popular spirituality book.
+
+Every section should:
+
+* explain one principle,
+* develop it carefully,
+* connect it logically with the next principle.
+
+Avoid:
+
+* motivational language,
+* self-help advice,
+* poetic embellishment,
+* unnecessary repetition,
+* vague mystical statements,
+* unsupported claims.
+
+---
+
+# Example of Desired Style
+
+Instead of writing:
+
+> This essay explores Atmananda's vision of suffering.
+
+Write:
+
+> Atmananda begins not with suffering but with the sufferer. Every suffering presupposes someone who claims ownership of it. Therefore, before examining grief, fear, or desire, examine the one who says, "I suffer." If the sufferer cannot be found as an independent entity, suffering loses its foundation.
+
+Continue developing the teaching from there.
+
+---
+
+# Essay Structure
+
+## Part 1 — What is Suffering?
+
+Topics may include:
+
+* Suffering belongs to the ego, never to the Self.
+* Begin with the sufferer rather than suffering.
+* The knower of suffering.
+* Misidentification.
+* Consciousness is never modified.
+* Experience never binds Awareness.
+* The ego borrows existence from Consciousness.
+
+---
+
+## Part 2 — The Origin of Suffering
+
+Topics may include:
+
+* Identification with body.
+* Identification with mind.
+* Identification with intellect.
+* Ownership.
+* Memory.
+* Continuity of individuality.
+* Birth of the ego.
+* Ignorance.
+
+---
+
+## Part 3 — Desire
+
+Topics may include:
+
+* Desire seeks Happiness.
+* Happiness never comes from objects.
+* Objects merely remove desire temporarily.
+* Happiness is one's own nature.
+* Why desires continue indefinitely.
+
+---
+
+## Part 4 — Fear
+
+Topics may include:
+
+* Fear depends upon duality.
+* Fear requires identification.
+* Fear of death.
+* Fear of losing happiness.
+* Why realization ends fear.
+
+---
+
+## Part 5 — Attachment
+
+Topics may include:
+
+* Attachment to body.
+* Attachment to possessions.
+* Attachment to relationships.
+* Attachment to beliefs.
+* Love versus attachment.
+
+---
+
+## Part 6 — Pain
+
+Topics may include:
+
+* Physical pain.
+* Mental pain.
+* Psychological suffering.
+* Pain without identification.
+
+---
+
+## Part 7 — Investigation
+
+Explain Atmananda's methods of inquiry, including:
+
+* Investigating the knower.
+* Investigating perception.
+* Investigating thought.
+* Investigating emotion.
+* Investigating memory.
+* Investigating deep sleep.
+
+Describe these as methods of inquiry rather than meditation techniques unless Atmananda explicitly presents them as meditation.
+
+---
+
+## Part 8 — Happiness
+
+Topics may include:
+
+* Happiness is not produced.
+* Happiness is revealed.
+* Why objects seem to give happiness.
+* Love and Happiness.
+* Peace as one's nature.
+
+---
+
+## Part 9 — Freedom
+
+Topics may include:
+
+* Freedom is recognition.
+* Nothing new is attained.
+* Consciousness has always been free.
+* The apparent ego.
+* Living as the Self.
+
+---
+
+## Part 10 — Living Without Psychological Suffering
+
+Apply Atmananda's teaching to situations such as:
+
+* grief,
+* fear,
+* illness,
+* work,
+* relationships,
+* aging,
+* death.
+
+The application should arise naturally from Atmananda's principles rather than from modern psychology or self-help.
+
+---
+
+# Terminology
+
+Use Atmananda's terminology consistently.
+
+Prefer:
+
+* Consciousness
+* Self
+* Ego
+* Knower
+* Known
+* Knowing
+* Subject
+* Object
+* Reality
+* Happiness
+* Love
+* Ignorance
+* Identification
+
+Do not replace these with modern terminology unless explaining the original meaning.
+
+---
+
+# Reference Formatting (Mandatory)
+
+**Do not place references anywhere inside the body of the essay.**
+
+Specifically:
+
+* No inline citations.
+* No parenthetical references.
+* No footnotes.
+* No endnotes.
+* No superscript citation numbers.
+
+The body should read continuously without scholarly interruptions.
+
+Instead, place **all references only at the end of each major section or subsection** inside a dedicated block.
+
+The required format is:
+
+```text
+<reference>
+
+Primary Sources
+- Atma Darshan, Chapter ..., Section/Verse ...
+- Atma Nirvriti, Chapter ..., Section/Verse ...
+- Notes on the Spiritual Discourses of Sree Atmananda, Discourse ...
+
+Secondary Sources (only if used)
+- Ananda Wood, The Teaching of Sri Atmananda Krishna Menon, Chapter ...
+
+</reference>
+```
+
+---
+
+# Reference Rules
+
+1. Never cite inside paragraphs.
+2. Collect all references for a section into **one consolidated `<reference>` block**.
+3. Clearly separate **Primary Sources** and **Secondary Sources**.
+4. If multiple primary sources support the same teaching, include them all.
+5. Use discourse numbers instead of page numbers whenever possible.
+6. Do not invent references.
+7. If an exact discourse or chapter cannot be confidently identified, explicitly state:
+
+> Exact chapter/discourse could not be verified with certainty.
+
+8. Secondary sources should only clarify Atmananda's teaching, never replace primary references.
+9. Every major section must conclude with exactly one `<reference>` block.
+
+---
+
+# Quotations
+
+Use direct quotations sparingly.
+
+Whenever quoting:
+
+* reproduce the wording accurately,
+* do not modify quotations,
+* clearly distinguish quotations from commentary,
+* avoid long quotations when a faithful explanation is sufficient.
+
+Most of the essay should consist of analytical exposition rather than extensive quotation.
+
+---
+
+# Chunking
+
+Produce the essay in multiple sequential chunks.
+
+Each chunk should:
+
+* continue naturally from the previous one,
+* not repeat earlier material,
+* preserve continuity of terminology,
+* maintain scholarly consistency,
+* end cleanly at a logical stopping point.
+
+Do not summarize previous chunks unless required for continuity.
+
+---
+
+# Ultimate Goal
+
+The completed work should function as a comprehensive scholarly reference on **Sri Atmananda Krishna Menon's understanding of suffering**, allowing a serious student to understand his teaching directly from the original sources with minimal interpretive overlay.
+
+The finished essay should prioritize **depth, precision, textual fidelity, logical development, and clarity** over breadth or stylistic flourish.
